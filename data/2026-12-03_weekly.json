@@ -1,0 +1,152 @@
+[
+  {
+    "name": "backnotprop/plannotator",
+    "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+    "language": "TypeScript",
+    "total_stars": 16176,
+    "delta_stars": 1222,
+    "delta_text": "1,222 stars this week",
+    "forks": 1428,
+    "url": "https://github.com/backnotprop/plannotator"
+  },
+  {
+    "name": "google-labs-code/stitch-skills",
+    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "language": "TypeScript",
+    "total_stars": 15611,
+    "delta_stars": 2622,
+    "delta_text": "2,622 stars this week",
+    "forks": 1855,
+    "url": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+    "name": "GoogleChrome/modern-web-guidance-src",
+    "description": "Keep your coding agent up to date with the latest web best practices",
+    "language": "TypeScript",
+    "total_stars": 12376,
+    "delta_stars": 1487,
+    "delta_text": "1,487 stars this week",
+    "forks": 807,
+    "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
+  },
+  {
+    "name": "n8n-io/nod",
+    "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+    "language": "TypeScript",
+    "total_stars": 6175,
+    "delta_stars": 2504,
+    "delta_text": "2,504 stars this week",
+    "forks": 899,
+    "url": "https://github.com/n8n-io/nod"
+  },
+  {
+    "name": "alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+    "language": "Go",
+    "total_stars": 57873,
+    "delta_stars": 1761,
+    "delta_text": "1,761 stars this week",
+    "forks": 4673,
+    "url": "https://github.com/alibaba/open-code-review"
+  },
+  {
+    "name": "mvanhorn/last30days-skill",
+    "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+    "language": "Python",
+    "total_stars": 79423,
+    "delta_stars": 4939,
+    "delta_text": "4,939 stars this week",
+    "forks": 7233,
+    "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
+    "language": "TypeScript",
+    "total_stars": 60185,
+    "delta_stars": 969,
+    "delta_text": "969 stars this week",
+    "forks": 4853,
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  {
+    "name": "tradermonty/claude-trading-skills",
+    "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+    "language": "Python",
+    "total_stars": 9485,
+    "delta_stars": 1116,
+    "delta_text": "1,116 stars this week",
+    "forks": 1555,
+    "url": "https://github.com/tradermonty/claude-trading-skills"
+  },
+  {
+    "name": "ag-ui-protocol/ag-ui",
+    "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "language": "TypeScript",
+    "total_stars": 22474,
+    "delta_stars": 883,
+    "delta_text": "883 stars this week",
+    "forks": 2115,
+    "url": "https://github.com/ag-ui-protocol/ag-ui"
+  },
+  {
+    "name": "meta/astryx",
+    "description": "An open source design system that's fully customizable and agent ready",
+    "language": "TypeScript",
+    "total_stars": 34436,
+    "delta_stars": 1529,
+    "delta_text": "1,529 stars this week",
+    "forks": 2681,
+    "url": "https://github.com/meta/astryx"
+  },
+  {
+    "name": "pookjw/HermesEnabler",
+    "description": "Enable Hermès Watch Faces on any Apple Watch devices",
+    "language": "Objective-C",
+    "total_stars": 2755,
+    "delta_stars": 253,
+    "delta_text": "253 stars this week",
+    "forks": 218,
+    "url": "https://github.com/pookjw/HermesEnabler"
+  },
+  {
+    "name": "we-promise/sure",
+    "description": "The personal finance app for everyone (by everyone)",
+    "language": "Ruby",
+    "total_stars": 18803,
+    "delta_stars": 1015,
+    "delta_text": "1,015 stars this week",
+    "forks": 1616,
+    "url": "https://github.com/we-promise/sure"
+  },
+  {
+    "name": "obsidianmd/obsidian-skills",
+    "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+    "language": "Shell",
+    "total_stars": 55805,
+    "delta_stars": 1935,
+    "delta_text": "1,935 stars this week",
+    "forks": 3951,
+    "url": "https://github.com/obsidianmd/obsidian-skills"
+  },
+  {
+    "name": "dream-num/univer",
+    "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+    "language": "TypeScript",
+    "total_stars": 32397,
+    "delta_stars": 826,
+    "delta_text": "826 stars this week",
+    "forks": 2858,
+    "url": "https://github.com/dream-num/univer"
+  },
+  {
+    "name": "kajisho5/ffmpeg-skill",
+    "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "language": "Python",
+    "total_stars": 13636,
+    "delta_stars": 2804,
+    "delta_text": "2,804 stars this week",
+    "forks": 1084,
+    "url": "https://github.com/kajisho5/ffmpeg-skill"
+  }
+]
