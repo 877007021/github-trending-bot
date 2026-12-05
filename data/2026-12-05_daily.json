@@ -1,0 +1,112 @@
+[
+  {
+    "name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "total_stars": 339667,
+    "delta_stars": 694,
+    "delta_text": "694 stars today",
+    "forks": 28727,
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "name": "bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "language": "C++",
+    "total_stars": 91078,
+    "delta_stars": 49,
+    "delta_text": "49 stars today",
+    "forks": 39542,
+    "url": "https://github.com/bitcoin/bitcoin"
+  },
+  {
+    "name": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "total_stars": 17326,
+    "delta_stars": 231,
+    "delta_text": "231 stars today",
+    "forks": 1208,
+    "url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "name": "andrewyng/openworker",
+    "description": "",
+    "language": "Python",
+    "total_stars": 20481,
+    "delta_stars": 297,
+    "delta_text": "297 stars today",
+    "forks": 2963,
+    "url": "https://github.com/andrewyng/openworker"
+  },
+  {
+    "name": "Universidade-Livre/ciencia-da-computacao",
+    "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+    "language": "",
+    "total_stars": 21339,
+    "delta_stars": 59,
+    "delta_text": "59 stars today",
+    "forks": 1746,
+    "url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
+  },
+  {
+    "name": "ravindu644/Droidspaces-OSS",
+    "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+    "language": "Kotlin",
+    "total_stars": 3131,
+    "delta_stars": 135,
+    "delta_text": "135 stars today",
+    "forks": 368,
+    "url": "https://github.com/ravindu644/Droidspaces-OSS"
+  },
+  {
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "total_stars": 7254,
+    "delta_stars": 28,
+    "delta_text": "28 stars today",
+    "forks": 1465,
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "name": "Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "language": "TypeScript",
+    "total_stars": 31438,
+    "delta_stars": 66,
+    "delta_text": "66 stars today",
+    "forks": 2581,
+    "url": "https://github.com/Infisical/infisical"
+  },
+  {
+    "name": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "total_stars": 21693,
+    "delta_stars": 279,
+    "delta_text": "279 stars today",
+    "forks": 2640,
+    "url": "https://github.com/cursor/plugins"
+  },
+  {
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
+    "language": "TypeScript",
+    "total_stars": 60660,
+    "delta_stars": 158,
+    "delta_text": "158 stars today",
+    "forks": 4919,
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  {
+    "name": "TauricResearch/TradingAgents",
+    "description": "TradingAgents: Towards Agentic Finance Research",
+    "language": "TypeScript",
+    "total_stars": 125210,
+    "delta_stars": 215,
+    "delta_text": "215 stars today",
+    "forks": 23939,
+    "url": "https://github.com/TauricResearch/TradingAgents"
+  }
+]

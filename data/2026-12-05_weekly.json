@@ -1,0 +1,142 @@
+[
+  {
+    "name": "anthropics/formal-math",
+    "description": "",
+    "language": "Lean",
+    "total_stars": 1942,
+    "delta_stars": 761,
+    "delta_text": "761 stars this week",
+    "forks": 252,
+    "url": "https://github.com/anthropics/formal-math"
+  },
+  {
+    "name": "p-e-w/heretic",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "language": "Python",
+    "total_stars": 45534,
+    "delta_stars": 2050,
+    "delta_text": "2,050 stars this week",
+    "forks": 8624,
+    "url": "https://github.com/p-e-w/heretic"
+  },
+  {
+    "name": "elementalsouls/Claude-BugHunter",
+    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "language": "Python",
+    "total_stars": 35368,
+    "delta_stars": 9864,
+    "delta_text": "9,864 stars this week",
+    "forks": 3497,
+    "url": "https://github.com/elementalsouls/Claude-BugHunter"
+  },
+  {
+    "name": "zhouxiaoka/autoclip",
+    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "language": "Python",
+    "total_stars": 22134,
+    "delta_stars": 4676,
+    "delta_text": "4,676 stars this week",
+    "forks": 3075,
+    "url": "https://github.com/zhouxiaoka/autoclip"
+  },
+  {
+    "name": "mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+    "language": "Python",
+    "total_stars": 80742,
+    "delta_stars": 4550,
+    "delta_text": "4,550 stars this week",
+    "forks": 7499,
+    "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "name": "VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "language": "",
+    "total_stars": 133604,
+    "delta_stars": 3289,
+    "delta_text": "3,289 stars this week",
+    "forks": 14659,
+    "url": "https://github.com/VoltAgent/awesome-design-md"
+  },
+  {
+    "name": "cathrynlavery/diagram-design",
+    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "language": "HTML",
+    "total_stars": 79230,
+    "delta_stars": 4880,
+    "delta_text": "4,880 stars this week",
+    "forks": 5548,
+    "url": "https://github.com/cathrynlavery/diagram-design"
+  },
+  {
+    "name": "HKUDS/CLI-Anything",
+    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "language": "Python",
+    "total_stars": 71039,
+    "delta_stars": 4236,
+    "delta_text": "4,236 stars this week",
+    "forks": 6692,
+    "url": "https://github.com/HKUDS/CLI-Anything"
+  },
+  {
+    "name": "obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.",
+    "language": "Shell",
+    "total_stars": 332897,
+    "delta_stars": 6175,
+    "delta_text": "6,175 stars this week",
+    "forks": 29833,
+    "url": "https://github.com/obra/superpowers"
+  },
+  {
+    "name": "google-labs-code/stitch-skills",
+    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "language": "TypeScript",
+    "total_stars": 16518,
+    "delta_stars": 2963,
+    "delta_text": "2,963 stars this week",
+    "forks": 1905,
+    "url": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+    "name": "stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "language": "TypeScript",
+    "total_stars": 156724,
+    "delta_stars": 14211,
+    "delta_text": "14,211 stars this week",
+    "forks": 10066,
+    "url": "https://github.com/stablyai/orca"
+  },
+  {
+    "name": "toeverything/AFFiNE",
+    "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+    "language": "TypeScript",
+    "total_stars": 82416,
+    "delta_stars": 3257,
+    "delta_text": "3,257 stars this week",
+    "forks": 6226,
+    "url": "https://github.com/toeverything/AFFiNE"
+  },
+  {
+    "name": "yc-software/qm",
+    "description": "Multiplayer agent harness for teams",
+    "language": "TypeScript",
+    "total_stars": 16285,
+    "delta_stars": 440,
+    "delta_text": "440 stars this week",
+    "forks": 2021,
+    "url": "https://github.com/yc-software/qm"
+  },
+  {
+    "name": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "total_stars": 21694,
+    "delta_stars": 1667,
+    "delta_text": "1,667 stars this week",
+    "forks": 2640,
+    "url": "https://github.com/cursor/plugins"
+  }
+]
