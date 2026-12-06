@@ -1,0 +1,172 @@
+[
+  {
+    "name": "backnotprop/plannotator",
+    "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+    "language": "TypeScript",
+    "total_stars": 16625,
+    "delta_stars": 6788,
+    "delta_text": "6,788 stars this month",
+    "forks": 1439,
+    "url": "https://github.com/backnotprop/plannotator"
+  },
+  {
+    "name": "google-labs-code/stitch-skills",
+    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "language": "TypeScript",
+    "total_stars": 16752,
+    "delta_stars": 8026,
+    "delta_text": "8,026 stars this month",
+    "forks": 1923,
+    "url": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+    "name": "anthropics/skills",
+    "description": "Public repository for Agent Skills",
+    "language": "Python",
+    "total_stars": 204814,
+    "delta_stars": 17641,
+    "delta_text": "17,641 stars this month",
+    "forks": 24011,
+    "url": "https://github.com/anthropics/skills"
+  },
+  {
+    "name": "mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+    "language": "Python",
+    "total_stars": 81106,
+    "delta_stars": 14560,
+    "delta_text": "14,560 stars this month",
+    "forks": 7534,
+    "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "name": "HKUDS/CLI-Anything",
+    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "language": "Python",
+    "total_stars": 71304,
+    "delta_stars": 13168,
+    "delta_text": "13,168 stars this month",
+    "forks": 6727,
+    "url": "https://github.com/HKUDS/CLI-Anything"
+  },
+  {
+    "name": "p-e-w/heretic",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "language": "Python",
+    "total_stars": 45737,
+    "delta_stars": 6332,
+    "delta_text": "6,332 stars this month",
+    "forks": 8763,
+    "url": "https://github.com/p-e-w/heretic"
+  },
+  {
+    "name": "pingdotgg/t3code",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "language": "TypeScript",
+    "total_stars": 90401,
+    "delta_stars": 43200,
+    "delta_text": "43,200 stars this month",
+    "forks": 15591,
+    "url": "https://github.com/pingdotgg/t3code"
+  },
+  {
+    "name": "kajisho5/ffmpeg-skill",
+    "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "language": "Python",
+    "total_stars": 14538,
+    "delta_stars": 9887,
+    "delta_text": "9,887 stars this month",
+    "forks": 1133,
+    "url": "https://github.com/kajisho5/ffmpeg-skill"
+  },
+  {
+    "name": "milind-soni/OpenMausBot",
+    "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+    "language": "TypeScript",
+    "total_stars": 30873,
+    "delta_stars": 18546,
+    "delta_text": "18,546 stars this month",
+    "forks": 4391,
+    "url": "https://github.com/milind-soni/OpenMausBot"
+  },
+  {
+    "name": "sherlock-project/sherlock",
+    "description": "Hunt down social media accounts by username across social networks",
+    "language": "Python",
+    "total_stars": 121369,
+    "delta_stars": 25862,
+    "delta_text": "25,862 stars this month",
+    "forks": 13762,
+    "url": "https://github.com/sherlock-project/sherlock"
+  },
+  {
+    "name": "tradermonty/claude-trading-skills",
+    "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+    "language": "Python",
+    "total_stars": 9934,
+    "delta_stars": 6238,
+    "delta_text": "6,238 stars this month",
+    "forks": 1546,
+    "url": "https://github.com/tradermonty/claude-trading-skills"
+  },
+  {
+    "name": "vercel-labs/agent-browser",
+    "description": "Browser automation CLI for AI agents",
+    "language": "Rust",
+    "total_stars": 55670,
+    "delta_stars": 10182,
+    "delta_text": "10,182 stars this month",
+    "forks": 3879,
+    "url": "https://github.com/vercel-labs/agent-browser"
+  },
+  {
+    "name": "obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.",
+    "language": "Shell",
+    "total_stars": 333392,
+    "delta_stars": 24523,
+    "delta_text": "24,523 stars this month",
+    "forks": 29895,
+    "url": "https://github.com/obra/superpowers"
+  },
+  {
+    "name": "google/elephant-goldfish-model",
+    "description": "Open-source plugin for designing and reviewing software with agents",
+    "language": "Python",
+    "total_stars": 25321,
+    "delta_stars": 13183,
+    "delta_text": "13,183 stars this month",
+    "forks": 1876,
+    "url": "https://github.com/google/elephant-goldfish-model"
+  },
+  {
+    "name": "ZhuLinsen/daily_stock_analysis",
+    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+    "language": "Python",
+    "total_stars": 76190,
+    "delta_stars": 8847,
+    "delta_text": "8,847 stars this month",
+    "forks": 59541,
+    "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
+  },
+  {
+    "name": "NVIDIA/auto-ontology",
+    "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+    "language": "Python",
+    "total_stars": 19380,
+    "delta_stars": 13148,
+    "delta_text": "13,148 stars this month",
+    "forks": 1766,
+    "url": "https://github.com/NVIDIA/auto-ontology"
+  },
+  {
+    "name": "obsidianmd/obsidian-skills",
+    "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+    "language": "Shell",
+    "total_stars": 56488,
+    "delta_stars": 5713,
+    "delta_text": "5,713 stars this month",
+    "forks": 3982,
+    "url": "https://github.com/obsidianmd/obsidian-skills"
+  }
+]
