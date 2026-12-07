@@ -1,0 +1,172 @@
+[
+  {
+    "name": "elementalsouls/Claude-BugHunter",
+    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "language": "Python",
+    "total_stars": 35975,
+    "delta_stars": 30664,
+    "delta_text": "30,664 stars this month",
+    "forks": 3553,
+    "url": "https://github.com/elementalsouls/Claude-BugHunter"
+  },
+  {
+    "name": "backnotprop/plannotator",
+    "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+    "language": "TypeScript",
+    "total_stars": 16747,
+    "delta_stars": 6904,
+    "delta_text": "6,904 stars this month",
+    "forks": 1440,
+    "url": "https://github.com/backnotprop/plannotator"
+  },
+  {
+    "name": "google-labs-code/stitch-skills",
+    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "language": "TypeScript",
+    "total_stars": 17005,
+    "delta_stars": 8309,
+    "delta_text": "8,309 stars this month",
+    "forks": 1943,
+    "url": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+    "name": "anthropics/skills",
+    "description": "Public repository for Agent Skills",
+    "language": "Python",
+    "total_stars": 205207,
+    "delta_stars": 17647,
+    "delta_text": "17,647 stars this month",
+    "forks": 24056,
+    "url": "https://github.com/anthropics/skills"
+  },
+  {
+    "name": "mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+    "language": "Python",
+    "total_stars": 81531,
+    "delta_stars": 14858,
+    "delta_text": "14,858 stars this month",
+    "forks": 7586,
+    "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "name": "HKUDS/CLI-Anything",
+    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "language": "Python",
+    "total_stars": 71534,
+    "delta_stars": 13363,
+    "delta_text": "13,363 stars this month",
+    "forks": 6755,
+    "url": "https://github.com/HKUDS/CLI-Anything"
+  },
+  {
+    "name": "p-e-w/heretic",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "language": "Python",
+    "total_stars": 46089,
+    "delta_stars": 6385,
+    "delta_text": "6,385 stars this month",
+    "forks": 8979,
+    "url": "https://github.com/p-e-w/heretic"
+  },
+  {
+    "name": "pingdotgg/t3code",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "language": "TypeScript",
+    "total_stars": 91378,
+    "delta_stars": 42374,
+    "delta_text": "42,374 stars this month",
+    "forks": 15712,
+    "url": "https://github.com/pingdotgg/t3code"
+  },
+  {
+    "name": "kajisho5/ffmpeg-skill",
+    "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "language": "Python",
+    "total_stars": 14794,
+    "delta_stars": 10064,
+    "delta_text": "10,064 stars this month",
+    "forks": 1144,
+    "url": "https://github.com/kajisho5/ffmpeg-skill"
+  },
+  {
+    "name": "tradermonty/claude-trading-skills",
+    "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+    "language": "Python",
+    "total_stars": 10095,
+    "delta_stars": 6372,
+    "delta_text": "6,372 stars this month",
+    "forks": 1556,
+    "url": "https://github.com/tradermonty/claude-trading-skills"
+  },
+  {
+    "name": "milind-soni/OpenMausBot",
+    "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+    "language": "TypeScript",
+    "total_stars": 31066,
+    "delta_stars": 16838,
+    "delta_text": "16,838 stars this month",
+    "forks": 4417,
+    "url": "https://github.com/milind-soni/OpenMausBot"
+  },
+  {
+    "name": "ZhuLinsen/daily_stock_analysis",
+    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+    "language": "Python",
+    "total_stars": 76464,
+    "delta_stars": 9048,
+    "delta_text": "9,048 stars this month",
+    "forks": 59644,
+    "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
+  },
+  {
+    "name": "obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.",
+    "language": "Shell",
+    "total_stars": 334017,
+    "delta_stars": 24444,
+    "delta_text": "24,444 stars this month",
+    "forks": 29949,
+    "url": "https://github.com/obra/superpowers"
+  },
+  {
+    "name": "sherlock-project/sherlock",
+    "description": "Hunt down social media accounts by username across social networks",
+    "language": "Python",
+    "total_stars": 121670,
+    "delta_stars": 24249,
+    "delta_text": "24,249 stars this month",
+    "forks": 13769,
+    "url": "https://github.com/sherlock-project/sherlock"
+  },
+  {
+    "name": "obsidianmd/obsidian-skills",
+    "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+    "language": "Shell",
+    "total_stars": 56850,
+    "delta_stars": 5952,
+    "delta_text": "5,952 stars this month",
+    "forks": 4010,
+    "url": "https://github.com/obsidianmd/obsidian-skills"
+  },
+  {
+    "name": "LadybirdBrowser/ladybird",
+    "description": "Truly independent web browser",
+    "language": "Rust",
+    "total_stars": 70798,
+    "delta_stars": 4100,
+    "delta_text": "4,100 stars this month",
+    "forks": 3422,
+    "url": "https://github.com/LadybirdBrowser/ladybird"
+  },
+  {
+    "name": "Nutlope/hallmark",
+    "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+    "language": "CSS",
+    "total_stars": 67896,
+    "delta_stars": 18721,
+    "delta_text": "18,721 stars this month",
+    "forks": 3800,
+    "url": "https://github.com/Nutlope/hallmark"
+  }
+]

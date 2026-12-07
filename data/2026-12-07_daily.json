@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "language": "C++",
+    "total_stars": 54400,
+    "delta_stars": 1170,
+    "delta_text": "1,170 stars today",
+    "forks": 6265,
+    "url": "https://github.com/Niko1221/Strata"
+  },
+  {
+    "name": "bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "language": "C++",
+    "total_stars": 91784,
+    "delta_stars": 276,
+    "delta_text": "276 stars today",
+    "forks": 39732,
+    "url": "https://github.com/bitcoin/bitcoin"
+  },
+  {
+    "name": "andrewyng/openworker",
+    "description": "",
+    "language": "Python",
+    "total_stars": 21506,
+    "delta_stars": 427,
+    "delta_text": "427 stars today",
+    "forks": 3158,
+    "url": "https://github.com/andrewyng/openworker"
+  },
+  {
+    "name": "jundot/omlx",
+    "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "language": "Python",
+    "total_stars": 24807,
+    "delta_stars": 306,
+    "delta_text": "306 stars today",
+    "forks": 2441,
+    "url": "https://github.com/jundot/omlx"
+  },
+  {
+    "name": "jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "language": "C++",
+    "total_stars": 3526,
+    "delta_stars": 304,
+    "delta_text": "304 stars today",
+    "forks": 644,
+    "url": "https://github.com/jesdga95/basalt"
+  },
+  {
+    "name": "Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "language": "TypeScript",
+    "total_stars": 32665,
+    "delta_stars": 702,
+    "delta_text": "702 stars today",
+    "forks": 2814,
+    "url": "https://github.com/Infisical/infisical"
+  },
+  {
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
+    "language": "TypeScript",
+    "total_stars": 61413,
+    "delta_stars": 405,
+    "delta_text": "405 stars today",
+    "forks": 5110,
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  {
+    "name": "RinDig/icm-architect",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "language": "Python",
+    "total_stars": 7502,
+    "delta_stars": 2723,
+    "delta_text": "2,723 stars today",
+    "forks": 665,
+    "url": "https://github.com/RinDig/icm-architect"
+  },
+  {
+    "name": "unslothai/unsloth",
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "language": "Python",
+    "total_stars": 81743,
+    "delta_stars": 476,
+    "delta_text": "476 stars today",
+    "forks": 7748,
+    "url": "https://github.com/unslothai/unsloth"
+  },
+  {
+    "name": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "total_stars": 19514,
+    "delta_stars": 1056,
+    "delta_text": "1,056 stars today",
+    "forks": 1450,
+    "url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "name": "ArnasDon/wacrm",
+    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "language": "TypeScript",
+    "total_stars": 3637,
+    "delta_stars": 357,
+    "delta_text": "357 stars today",
+    "forks": 7491,
+    "url": "https://github.com/ArnasDon/wacrm"
+  },
+  {
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "total_stars": 7938,
+    "delta_stars": 73,
+    "delta_text": "73 stars today",
+    "forks": 1587,
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  }
+]
