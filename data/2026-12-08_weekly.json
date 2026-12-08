@@ -1,0 +1,142 @@
+[
+  {
+    "name": "anthropics/formal-math",
+    "description": "",
+    "language": "Lean",
+    "total_stars": 2255,
+    "delta_stars": 1039,
+    "delta_text": "1,039 stars this week",
+    "forks": 284,
+    "url": "https://github.com/anthropics/formal-math"
+  },
+  {
+    "name": "VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "language": "",
+    "total_stars": 137058,
+    "delta_stars": 6680,
+    "delta_text": "6,680 stars this week",
+    "forks": 14998,
+    "url": "https://github.com/VoltAgent/awesome-design-md"
+  },
+  {
+    "name": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "total_stars": 21000,
+    "delta_stars": 4419,
+    "delta_text": "4,419 stars this week",
+    "forks": 1646,
+    "url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "name": "stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "language": "TypeScript",
+    "total_stars": 164654,
+    "delta_stars": 15894,
+    "delta_text": "15,894 stars this week",
+    "forks": 10571,
+    "url": "https://github.com/stablyai/orca"
+  },
+  {
+    "name": "p-e-w/heretic",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "language": "Python",
+    "total_stars": 46322,
+    "delta_stars": 2245,
+    "delta_text": "2,245 stars this week",
+    "forks": 9175,
+    "url": "https://github.com/p-e-w/heretic"
+  },
+  {
+    "name": "kunkundi/crossdesk",
+    "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+    "language": "C++",
+    "total_stars": 12575,
+    "delta_stars": 2738,
+    "delta_text": "2,738 stars this week",
+    "forks": 1393,
+    "url": "https://github.com/kunkundi/crossdesk"
+  },
+  {
+    "name": "zhouxiaoka/autoclip",
+    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "language": "Python",
+    "total_stars": 23150,
+    "delta_stars": 3834,
+    "delta_text": "3,834 stars this week",
+    "forks": 3044,
+    "url": "https://github.com/zhouxiaoka/autoclip"
+  },
+  {
+    "name": "mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+    "language": "Python",
+    "total_stars": 82096,
+    "delta_stars": 3959,
+    "delta_text": "3,959 stars this week",
+    "forks": 7489,
+    "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "name": "cathrynlavery/diagram-design",
+    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "language": "HTML",
+    "total_stars": 80549,
+    "delta_stars": 4403,
+    "delta_text": "4,403 stars this week",
+    "forks": 5553,
+    "url": "https://github.com/cathrynlavery/diagram-design"
+  },
+  {
+    "name": "jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "language": "C++",
+    "total_stars": 4257,
+    "delta_stars": 1296,
+    "delta_text": "1,296 stars this week",
+    "forks": 822,
+    "url": "https://github.com/jesdga95/basalt"
+  },
+  {
+    "name": "elementalsouls/Claude-BugHunter",
+    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "language": "Python",
+    "total_stars": 36497,
+    "delta_stars": 6959,
+    "delta_text": "6,959 stars this week",
+    "forks": 3452,
+    "url": "https://github.com/elementalsouls/Claude-BugHunter"
+  },
+  {
+    "name": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "total_stars": 22397,
+    "delta_stars": 1750,
+    "delta_text": "1,750 stars this week",
+    "forks": 2695,
+    "url": "https://github.com/cursor/plugins"
+  },
+  {
+    "name": "google-labs-code/stitch-skills",
+    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "language": "TypeScript",
+    "total_stars": 17254,
+    "delta_stars": 2534,
+    "delta_text": "2,534 stars this week",
+    "forks": 1810,
+    "url": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+    "name": "obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.",
+    "language": "Shell",
+    "total_stars": 334639,
+    "delta_stars": 5405,
+    "delta_text": "5,405 stars this week",
+    "forks": 29902,
+    "url": "https://github.com/obra/superpowers"
+  }
+]
