@@ -1,0 +1,172 @@
+[
+  {
+    "name": "elementalsouls/Claude-BugHunter",
+    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "language": "Python",
+    "total_stars": 36830,
+    "delta_stars": 31462,
+    "delta_text": "31,462 stars this month",
+    "forks": 3462,
+    "url": "https://github.com/elementalsouls/Claude-BugHunter"
+  },
+  {
+    "name": "google-labs-code/stitch-skills",
+    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "language": "TypeScript",
+    "total_stars": 17466,
+    "delta_stars": 8707,
+    "delta_text": "8,707 stars this month",
+    "forks": 1817,
+    "url": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+    "name": "backnotprop/plannotator",
+    "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+    "language": "TypeScript",
+    "total_stars": 16999,
+    "delta_stars": 7132,
+    "delta_text": "7,132 stars this month",
+    "forks": 1394,
+    "url": "https://github.com/backnotprop/plannotator"
+  },
+  {
+    "name": "mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+    "language": "Python",
+    "total_stars": 82537,
+    "delta_stars": 15596,
+    "delta_text": "15,596 stars this month",
+    "forks": 7503,
+    "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "name": "anthropics/skills",
+    "description": "Public repository for Agent Skills",
+    "language": "Python",
+    "total_stars": 206066,
+    "delta_stars": 17301,
+    "delta_text": "17,301 stars this month",
+    "forks": 24137,
+    "url": "https://github.com/anthropics/skills"
+  },
+  {
+    "name": "HKUDS/CLI-Anything",
+    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "language": "Python",
+    "total_stars": 72071,
+    "delta_stars": 13760,
+    "delta_text": "13,760 stars this month",
+    "forks": 6652,
+    "url": "https://github.com/HKUDS/CLI-Anything"
+  },
+  {
+    "name": "p-e-w/heretic",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "language": "Python",
+    "total_stars": 46481,
+    "delta_stars": 6583,
+    "delta_text": "6,583 stars this month",
+    "forks": 9280,
+    "url": "https://github.com/p-e-w/heretic"
+  },
+  {
+    "name": "meta/astryx",
+    "description": "An open source design system that's fully customizable and agent ready",
+    "language": "TypeScript",
+    "total_stars": 35641,
+    "delta_stars": 20739,
+    "delta_text": "20,739 stars this month",
+    "forks": 2785,
+    "url": "https://github.com/meta/astryx"
+  },
+  {
+    "name": "kajisho5/ffmpeg-skill",
+    "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "language": "Python",
+    "total_stars": 15309,
+    "delta_stars": 10400,
+    "delta_text": "10,400 stars this month",
+    "forks": 1166,
+    "url": "https://github.com/kajisho5/ffmpeg-skill"
+  },
+  {
+    "name": "pingdotgg/t3code",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "language": "TypeScript",
+    "total_stars": 93884,
+    "delta_stars": 41921,
+    "delta_text": "41,921 stars this month",
+    "forks": 16046,
+    "url": "https://github.com/pingdotgg/t3code"
+  },
+  {
+    "name": "tradermonty/claude-trading-skills",
+    "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+    "language": "Python",
+    "total_stars": 10334,
+    "delta_stars": 6588,
+    "delta_text": "6,588 stars this month",
+    "forks": 1543,
+    "url": "https://github.com/tradermonty/claude-trading-skills"
+  },
+  {
+    "name": "ZhuLinsen/daily_stock_analysis",
+    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+    "language": "Python",
+    "total_stars": 76968,
+    "delta_stars": 9209,
+    "delta_text": "9,209 stars this month",
+    "forks": 59804,
+    "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
+  },
+  {
+    "name": "obsidianmd/obsidian-skills",
+    "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+    "language": "Shell",
+    "total_stars": 57483,
+    "delta_stars": 6464,
+    "delta_text": "6,464 stars this month",
+    "forks": 4029,
+    "url": "https://github.com/obsidianmd/obsidian-skills"
+  },
+  {
+    "name": "obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.",
+    "language": "Shell",
+    "total_stars": 335160,
+    "delta_stars": 24572,
+    "delta_text": "24,572 stars this month",
+    "forks": 29930,
+    "url": "https://github.com/obra/superpowers"
+  },
+  {
+    "name": "LadybirdBrowser/ladybird",
+    "description": "Truly independent web browser",
+    "language": "Rust",
+    "total_stars": 71118,
+    "delta_stars": 4369,
+    "delta_text": "4,369 stars this month",
+    "forks": 3446,
+    "url": "https://github.com/LadybirdBrowser/ladybird"
+  },
+  {
+    "name": "jingyaogong/minimind",
+    "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+    "language": "Python",
+    "total_stars": 76176,
+    "delta_stars": 11339,
+    "delta_text": "11,339 stars this month",
+    "forks": 9962,
+    "url": "https://github.com/jingyaogong/minimind"
+  },
+  {
+    "name": "ggml-org/llama.cpp",
+    "description": "LLM inference in C/C++",
+    "language": "C++",
+    "total_stars": 138376,
+    "delta_stars": 5822,
+    "delta_text": "5,822 stars this month",
+    "forks": 26884,
+    "url": "https://github.com/ggml-org/llama.cpp"
+  }
+]

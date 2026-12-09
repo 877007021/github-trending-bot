@@ -1,0 +1,152 @@
+[
+  {
+    "name": "VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "language": "",
+    "total_stars": 137748,
+    "delta_stars": 7273,
+    "delta_text": "7,273 stars this week",
+    "forks": 15042,
+    "url": "https://github.com/VoltAgent/awesome-design-md"
+  },
+  {
+    "name": "anthropics/formal-math",
+    "description": "",
+    "language": "Lean",
+    "total_stars": 2335,
+    "delta_stars": 804,
+    "delta_text": "804 stars this week",
+    "forks": 290,
+    "url": "https://github.com/anthropics/formal-math"
+  },
+  {
+    "name": "p-e-w/heretic",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "language": "Python",
+    "total_stars": 46481,
+    "delta_stars": 1942,
+    "delta_text": "1,942 stars this week",
+    "forks": 9280,
+    "url": "https://github.com/p-e-w/heretic"
+  },
+  {
+    "name": "jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "language": "C++",
+    "total_stars": 4758,
+    "delta_stars": 1879,
+    "delta_text": "1,879 stars this week",
+    "forks": 941,
+    "url": "https://github.com/jesdga95/basalt"
+  },
+  {
+    "name": "stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "language": "TypeScript",
+    "total_stars": 167604,
+    "delta_stars": 17137,
+    "delta_text": "17,137 stars this week",
+    "forks": 10776,
+    "url": "https://github.com/stablyai/orca"
+  },
+  {
+    "name": "andrewyng/openworker",
+    "description": "",
+    "language": "Python",
+    "total_stars": 22321,
+    "delta_stars": 2300,
+    "delta_text": "2,300 stars this week",
+    "forks": 3296,
+    "url": "https://github.com/andrewyng/openworker"
+  },
+  {
+    "name": "magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "language": "Rust",
+    "total_stars": 13696,
+    "delta_stars": 3172,
+    "delta_text": "3,172 stars this week",
+    "forks": 1155,
+    "url": "https://github.com/magnitudedev/magnitude"
+  },
+  {
+    "name": "bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "language": "C++",
+    "total_stars": 92234,
+    "delta_stars": 1486,
+    "delta_text": "1,486 stars this week",
+    "forks": 39856,
+    "url": "https://github.com/bitcoin/bitcoin"
+  },
+  {
+    "name": "jundot/omlx",
+    "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "language": "Python",
+    "total_stars": 25201,
+    "delta_stars": 1007,
+    "delta_text": "1,007 stars this week",
+    "forks": 2604,
+    "url": "https://github.com/jundot/omlx"
+  },
+  {
+    "name": "mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+    "language": "Python",
+    "total_stars": 82537,
+    "delta_stars": 3692,
+    "delta_text": "3,692 stars this week",
+    "forks": 7503,
+    "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "name": "kunkundi/crossdesk",
+    "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+    "language": "C++",
+    "total_stars": 12893,
+    "delta_stars": 2514,
+    "delta_text": "2,514 stars this week",
+    "forks": 1413,
+    "url": "https://github.com/kunkundi/crossdesk"
+  },
+  {
+    "name": "zhouxiaoka/autoclip",
+    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "language": "Python",
+    "total_stars": 23475,
+    "delta_stars": 3360,
+    "delta_text": "3,360 stars this week",
+    "forks": 3030,
+    "url": "https://github.com/zhouxiaoka/autoclip"
+  },
+  {
+    "name": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "total_stars": 22627,
+    "delta_stars": 1782,
+    "delta_text": "1,782 stars this week",
+    "forks": 2663,
+    "url": "https://github.com/cursor/plugins"
+  },
+  {
+    "name": "cathrynlavery/diagram-design",
+    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "language": "HTML",
+    "total_stars": 80924,
+    "delta_stars": 3943,
+    "delta_text": "3,943 stars this week",
+    "forks": 5558,
+    "url": "https://github.com/cathrynlavery/diagram-design"
+  },
+  {
+    "name": "Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "language": "TypeScript",
+    "total_stars": 33427,
+    "delta_stars": 2408,
+    "delta_text": "2,408 stars this week",
+    "forks": 2917,
+    "url": "https://github.com/Infisical/infisical"
+  }
+]
