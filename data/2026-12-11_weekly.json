@@ -1,0 +1,182 @@
+[
+  {
+    "name": "magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "language": "Rust",
+    "total_stars": 17140,
+    "delta_stars": 6347,
+    "delta_text": "6,347 stars this week",
+    "forks": 1461,
+    "url": "https://github.com/magnitudedev/magnitude"
+  },
+  {
+    "name": "jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "language": "C++",
+    "total_stars": 5900,
+    "delta_stars": 2859,
+    "delta_text": "2,859 stars this week",
+    "forks": 1076,
+    "url": "https://github.com/jesdga95/basalt"
+  },
+  {
+    "name": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "total_stars": 22626,
+    "delta_stars": 5893,
+    "delta_text": "5,893 stars this week",
+    "forks": 1759,
+    "url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "name": "Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "language": "C++",
+    "total_stars": 60252,
+    "delta_stars": 9398,
+    "delta_text": "9,398 stars this week",
+    "forks": 6953,
+    "url": "https://github.com/Niko1221/Strata"
+  },
+  {
+    "name": "andrewyng/openworker",
+    "description": "",
+    "language": "Python",
+    "total_stars": 23060,
+    "delta_stars": 2909,
+    "delta_text": "2,909 stars this week",
+    "forks": 3402,
+    "url": "https://github.com/andrewyng/openworker"
+  },
+  {
+    "name": "VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "language": "",
+    "total_stars": 138962,
+    "delta_stars": 6790,
+    "delta_text": "6,790 stars this week",
+    "forks": 15138,
+    "url": "https://github.com/VoltAgent/awesome-design-md"
+  },
+  {
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "total_stars": 10856,
+    "delta_stars": 3337,
+    "delta_text": "3,337 stars this week",
+    "forks": 1991,
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "name": "jundot/omlx",
+    "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "language": "Python",
+    "total_stars": 25434,
+    "delta_stars": 1179,
+    "delta_text": "1,179 stars this week",
+    "forks": 2633,
+    "url": "https://github.com/jundot/omlx"
+  },
+  {
+    "name": "Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "language": "TypeScript",
+    "total_stars": 33712,
+    "delta_stars": 2610,
+    "delta_text": "2,610 stars this week",
+    "forks": 2931,
+    "url": "https://github.com/Infisical/infisical"
+  },
+  {
+    "name": "langbot-app/LangBot",
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "language": "Python",
+    "total_stars": 22604,
+    "delta_stars": 1916,
+    "delta_text": "1,916 stars this week",
+    "forks": 2142,
+    "url": "https://github.com/langbot-app/LangBot"
+  },
+  {
+    "name": "ArnasDon/wacrm",
+    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "language": "TypeScript",
+    "total_stars": 4359,
+    "delta_stars": 1372,
+    "delta_text": "1,372 stars this week",
+    "forks": 7868,
+    "url": "https://github.com/ArnasDon/wacrm"
+  },
+  {
+    "name": "stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "language": "TypeScript",
+    "total_stars": 174718,
+    "delta_stars": 18651,
+    "delta_text": "18,651 stars this week",
+    "forks": 11236,
+    "url": "https://github.com/stablyai/orca"
+  },
+  {
+    "name": "bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "language": "C++",
+    "total_stars": 92342,
+    "delta_stars": 1566,
+    "delta_text": "1,566 stars this week",
+    "forks": 39881,
+    "url": "https://github.com/bitcoin/bitcoin"
+  },
+  {
+    "name": "jackwener/OpenCLI",
+    "description": "Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+    "language": "JavaScript",
+    "total_stars": 33112,
+    "delta_stars": 1540,
+    "delta_text": "1,540 stars this week",
+    "forks": 3325,
+    "url": "https://github.com/jackwener/OpenCLI"
+  },
+  {
+    "name": "unslothai/unsloth",
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "language": "Python",
+    "total_stars": 83248,
+    "delta_stars": 2496,
+    "delta_text": "2,496 stars this week",
+    "forks": 8012,
+    "url": "https://github.com/unslothai/unsloth"
+  },
+  {
+    "name": "ethanplusai/sellbird",
+    "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+    "language": "Python",
+    "total_stars": 10460,
+    "delta_stars": 2255,
+    "delta_text": "2,255 stars this week",
+    "forks": 2089,
+    "url": "https://github.com/ethanplusai/sellbird"
+  },
+  {
+    "name": "dmtrKovalenko/fframes",
+    "description": "programmatic video rendering framework that is actually fast",
+    "language": "Rust",
+    "total_stars": 6670,
+    "delta_stars": 1789,
+    "delta_text": "1,789 stars this week",
+    "forks": 219,
+    "url": "https://github.com/dmtrKovalenko/fframes"
+  },
+  {
+    "name": "figma/mcp-server-guide",
+    "description": "A guide on how to use the Figma MCP server",
+    "language": "Python",
+    "total_stars": 2588,
+    "delta_stars": 304,
+    "delta_text": "304 stars this week",
+    "forks": 301,
+    "url": "https://github.com/figma/mcp-server-guide"
+  }
+]

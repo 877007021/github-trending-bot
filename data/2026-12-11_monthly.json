@@ -1,0 +1,182 @@
+[
+  {
+    "name": "BaaRai/ARTEX",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "language": "Go",
+    "total_stars": 37437,
+    "delta_stars": 34521,
+    "delta_text": "34,521 stars this month",
+    "forks": 13542,
+    "url": "https://github.com/BaaRai/ARTEX"
+  },
+  {
+    "name": "elementalsouls/Claude-BugHunter",
+    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "language": "Python",
+    "total_stars": 37482,
+    "delta_stars": 32111,
+    "delta_text": "32,111 stars this month",
+    "forks": 3511,
+    "url": "https://github.com/elementalsouls/Claude-BugHunter"
+  },
+  {
+    "name": "google-labs-code/stitch-skills",
+    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "language": "TypeScript",
+    "total_stars": 17804,
+    "delta_stars": 9074,
+    "delta_text": "9,074 stars this month",
+    "forks": 1828,
+    "url": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+    "name": "backnotprop/plannotator",
+    "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+    "language": "TypeScript",
+    "total_stars": 17186,
+    "delta_stars": 7241,
+    "delta_text": "7,241 stars this month",
+    "forks": 1401,
+    "url": "https://github.com/backnotprop/plannotator"
+  },
+  {
+    "name": "mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+    "language": "Python",
+    "total_stars": 83405,
+    "delta_stars": 16266,
+    "delta_text": "16,266 stars this month",
+    "forks": 7575,
+    "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "name": "p-e-w/heretic",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "language": "Python",
+    "total_stars": 46734,
+    "delta_stars": 6655,
+    "delta_text": "6,655 stars this month",
+    "forks": 9511,
+    "url": "https://github.com/p-e-w/heretic"
+  },
+  {
+    "name": "HKUDS/CLI-Anything",
+    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "language": "Python",
+    "total_stars": 72654,
+    "delta_stars": 14158,
+    "delta_text": "14,158 stars this month",
+    "forks": 6701,
+    "url": "https://github.com/HKUDS/CLI-Anything"
+  },
+  {
+    "name": "lemomo-ai/lemo-opuscar",
+    "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+    "language": "JavaScript",
+    "total_stars": 28197,
+    "delta_stars": 13554,
+    "delta_text": "13,554 stars this month",
+    "forks": 3756,
+    "url": "https://github.com/lemomo-ai/lemo-opuscar"
+  },
+  {
+    "name": "kajisho5/ffmpeg-skill",
+    "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "language": "Python",
+    "total_stars": 15888,
+    "delta_stars": 10809,
+    "delta_text": "10,809 stars this month",
+    "forks": 1214,
+    "url": "https://github.com/kajisho5/ffmpeg-skill"
+  },
+  {
+    "name": "pingdotgg/t3code",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "language": "TypeScript",
+    "total_stars": 96482,
+    "delta_stars": 41066,
+    "delta_text": "41,066 stars this month",
+    "forks": 16423,
+    "url": "https://github.com/pingdotgg/t3code"
+  },
+  {
+    "name": "tradermonty/claude-trading-skills",
+    "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+    "language": "Python",
+    "total_stars": 10587,
+    "delta_stars": 6808,
+    "delta_text": "6,808 stars this month",
+    "forks": 1562,
+    "url": "https://github.com/tradermonty/claude-trading-skills"
+  },
+  {
+    "name": "anthropics/skills",
+    "description": "Public repository for Agent Skills",
+    "language": "Python",
+    "total_stars": 206955,
+    "delta_stars": 15417,
+    "delta_text": "15,417 stars this month",
+    "forks": 24242,
+    "url": "https://github.com/anthropics/skills"
+  },
+  {
+    "name": "arjun988/blender-skills",
+    "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro &amp; Codex -&gt; MCP-powered production pipeline from blockout to engine export.",
+    "language": "TypeScript",
+    "total_stars": 6772,
+    "delta_stars": 4221,
+    "delta_text": "4,221 stars this month",
+    "forks": 612,
+    "url": "https://github.com/arjun988/blender-skills"
+  },
+  {
+    "name": "obsidianmd/obsidian-skills",
+    "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+    "language": "Shell",
+    "total_stars": 58046,
+    "delta_stars": 6508,
+    "delta_text": "6,508 stars this month",
+    "forks": 4053,
+    "url": "https://github.com/obsidianmd/obsidian-skills"
+  },
+  {
+    "name": "jingyaogong/minimind",
+    "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+    "language": "Python",
+    "total_stars": 76535,
+    "delta_stars": 11593,
+    "delta_text": "11,593 stars this month",
+    "forks": 9998,
+    "url": "https://github.com/jingyaogong/minimind"
+  },
+  {
+    "name": "obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.",
+    "language": "Shell",
+    "total_stars": 336220,
+    "delta_stars": 24535,
+    "delta_text": "24,535 stars this month",
+    "forks": 30031,
+    "url": "https://github.com/obra/superpowers"
+  },
+  {
+    "name": "LadybirdBrowser/ladybird",
+    "description": "Truly independent web browser",
+    "language": "Rust",
+    "total_stars": 71349,
+    "delta_stars": 4548,
+    "delta_text": "4,548 stars this month",
+    "forks": 3453,
+    "url": "https://github.com/LadybirdBrowser/ladybird"
+  },
+  {
+    "name": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "total_stars": 23237,
+    "delta_stars": 7199,
+    "delta_text": "7,199 stars this month",
+    "forks": 2738,
+    "url": "https://github.com/cursor/plugins"
+  }
+]
