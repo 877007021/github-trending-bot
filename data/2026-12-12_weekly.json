@@ -1,0 +1,172 @@
+[
+  {
+    "name": "magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "language": "Rust",
+    "total_stars": 17968,
+    "delta_stars": 7587,
+    "delta_text": "7,587 stars this week",
+    "forks": 1540,
+    "url": "https://github.com/magnitudedev/magnitude"
+  },
+  {
+    "name": "jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "language": "C++",
+    "total_stars": 6276,
+    "delta_stars": 3232,
+    "delta_text": "3,232 stars this week",
+    "forks": 1146,
+    "url": "https://github.com/jesdga95/basalt"
+  },
+  {
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "total_stars": 11158,
+    "delta_stars": 3748,
+    "delta_text": "3,748 stars this week",
+    "forks": 2037,
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "name": "langbot-app/LangBot",
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "language": "Python",
+    "total_stars": 23519,
+    "delta_stars": 3346,
+    "delta_text": "3,346 stars this week",
+    "forks": 2298,
+    "url": "https://github.com/langbot-app/LangBot"
+  },
+  {
+    "name": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "total_stars": 22939,
+    "delta_stars": 5928,
+    "delta_text": "5,928 stars this week",
+    "forks": 1775,
+    "url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "name": "Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "language": "C++",
+    "total_stars": 61075,
+    "delta_stars": 9831,
+    "delta_text": "9,831 stars this week",
+    "forks": 7039,
+    "url": "https://github.com/Niko1221/Strata"
+  },
+  {
+    "name": "andrewyng/openworker",
+    "description": "",
+    "language": "Python",
+    "total_stars": 23264,
+    "delta_stars": 2919,
+    "delta_text": "2,919 stars this week",
+    "forks": 3442,
+    "url": "https://github.com/andrewyng/openworker"
+  },
+  {
+    "name": "Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "language": "TypeScript",
+    "total_stars": 33822,
+    "delta_stars": 2684,
+    "delta_text": "2,684 stars this week",
+    "forks": 2936,
+    "url": "https://github.com/Infisical/infisical"
+  },
+  {
+    "name": "stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "language": "TypeScript",
+    "total_stars": 176856,
+    "delta_stars": 19578,
+    "delta_text": "19,578 stars this week",
+    "forks": 11386,
+    "url": "https://github.com/stablyai/orca"
+  },
+  {
+    "name": "mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "language": "JavaScript",
+    "total_stars": 37384,
+    "delta_stars": 1630,
+    "delta_text": "1,630 stars this week",
+    "forks": 2513,
+    "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "name": "jundot/omlx",
+    "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "language": "Python",
+    "total_stars": 25535,
+    "delta_stars": 1236,
+    "delta_text": "1,236 stars this week",
+    "forks": 2634,
+    "url": "https://github.com/jundot/omlx"
+  },
+  {
+    "name": "VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "language": "",
+    "total_stars": 139408,
+    "delta_stars": 6685,
+    "delta_text": "6,685 stars this week",
+    "forks": 15176,
+    "url": "https://github.com/VoltAgent/awesome-design-md"
+  },
+  {
+    "name": "PurpleDoubleD/locally-uncensored",
+    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "language": "TypeScript",
+    "total_stars": 8059,
+    "delta_stars": 3083,
+    "delta_text": "3,083 stars this week",
+    "forks": 1131,
+    "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+  },
+  {
+    "name": "unslothai/unsloth",
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "language": "Python",
+    "total_stars": 83549,
+    "delta_stars": 2539,
+    "delta_text": "2,539 stars this week",
+    "forks": 8035,
+    "url": "https://github.com/unslothai/unsloth"
+  },
+  {
+    "name": "bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "language": "C++",
+    "total_stars": 92372,
+    "delta_stars": 1547,
+    "delta_text": "1,547 stars this week",
+    "forks": 39855,
+    "url": "https://github.com/bitcoin/bitcoin"
+  },
+  {
+    "name": "koala73/worldmonitor",
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "language": "TypeScript",
+    "total_stars": 93209,
+    "delta_stars": 1372,
+    "delta_text": "1,372 stars this week",
+    "forks": 14665,
+    "url": "https://github.com/koala73/worldmonitor"
+  },
+  {
+    "name": "ArnasDon/wacrm",
+    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "language": "TypeScript",
+    "total_stars": 4444,
+    "delta_stars": 1497,
+    "delta_text": "1,497 stars this week",
+    "forks": 7925,
+    "url": "https://github.com/ArnasDon/wacrm"
+  }
+]
