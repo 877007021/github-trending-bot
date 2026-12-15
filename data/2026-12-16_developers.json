@@ -1,0 +1,177 @@
+[
+  {
+    "username": "flaviomartil",
+    "display_name": "Flávio Martil",
+    "popular_repo": "personal-pin",
+    "url": "https://github.com/flaviomartil",
+    "repo_url": "https://github.com/flaviomartil/personal-pin"
+  },
+  {
+    "username": "danielmeppiel",
+    "display_name": "Daniel Meppiel",
+    "popular_repo": "agentic-sdlc-handbook",
+    "url": "https://github.com/danielmeppiel",
+    "repo_url": "https://github.com/danielmeppiel/agentic-sdlc-handbook"
+  },
+  {
+    "username": "igorlukanin",
+    "display_name": "Igor Lukanin",
+    "popular_repo": "",
+    "url": "https://github.com/igorlukanin",
+    "repo_url": ""
+  },
+  {
+    "username": "backnotprop",
+    "display_name": "Michael Ramos",
+    "popular_repo": "pstack",
+    "url": "https://github.com/backnotprop",
+    "repo_url": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "username": "shiaho777",
+    "display_name": "shiaho",
+    "popular_repo": "web-to-app",
+    "url": "https://github.com/shiaho777",
+    "repo_url": "https://github.com/shiaho777/web-to-app"
+  },
+  {
+    "username": "mattt",
+    "display_name": "Mattt",
+    "popular_repo": "mdexclude",
+    "url": "https://github.com/mattt",
+    "repo_url": "https://github.com/mattt/mdexclude"
+  },
+  {
+    "username": "cryppadotta",
+    "display_name": "Dotta",
+    "popular_repo": "",
+    "url": "https://github.com/cryppadotta",
+    "repo_url": ""
+  },
+  {
+    "username": "LNPANDY",
+    "display_name": "LNP",
+    "popular_repo": "NX2Apple",
+    "url": "https://github.com/LNPANDY",
+    "repo_url": "https://github.com/LNPANDY/NX2Apple"
+  },
+  {
+    "username": "DeanChensj",
+    "display_name": "Shangjie Chen",
+    "popular_repo": "jiangshan-map",
+    "url": "https://github.com/DeanChensj",
+    "repo_url": "https://github.com/DeanChensj/jiangshan-map"
+  },
+  {
+    "username": "mxsm",
+    "display_name": "mxsm",
+    "popular_repo": "rocketmq-rust",
+    "url": "https://github.com/mxsm",
+    "repo_url": "https://github.com/mxsm/rocketmq-rust"
+  },
+  {
+    "username": "hrydgard",
+    "display_name": "Henrik Rydgård",
+    "popular_repo": "ppsspp",
+    "url": "https://github.com/hrydgard",
+    "repo_url": "https://github.com/hrydgard/ppsspp"
+  },
+  {
+    "username": "magnus919",
+    "display_name": "Magnus Hedemark",
+    "popular_repo": "agent-skills",
+    "url": "https://github.com/magnus919",
+    "repo_url": "https://github.com/magnus919/agent-skills"
+  },
+  {
+    "username": "kunchenguid",
+    "display_name": "Kun Chen",
+    "popular_repo": "firstmate",
+    "url": "https://github.com/kunchenguid",
+    "repo_url": "https://github.com/kunchenguid/firstmate"
+  },
+  {
+    "username": "amElnagdy",
+    "display_name": "Ahmed Nagdy",
+    "popular_repo": "design-hillclimb",
+    "url": "https://github.com/amElnagdy",
+    "repo_url": "https://github.com/amElnagdy/design-hillclimb"
+  },
+  {
+    "username": "rdbtCVS",
+    "display_name": "rdbt",
+    "popular_repo": "vape-rs",
+    "url": "https://github.com/rdbtCVS",
+    "repo_url": "https://github.com/rdbtCVS/vape-rs"
+  },
+  {
+    "username": "henrikklee",
+    "display_name": "Henrik Klee",
+    "popular_repo": "hackios-xnu-kernel",
+    "url": "https://github.com/henrikklee",
+    "repo_url": "https://github.com/henrikklee/hackios-xnu-kernel"
+  },
+  {
+    "username": "garrytan",
+    "display_name": "Garry Tan",
+    "popular_repo": "gstack",
+    "url": "https://github.com/garrytan",
+    "repo_url": "https://github.com/garrytan/gstack"
+  },
+  {
+    "username": "BigPizzaV3",
+    "display_name": "BigPizzaV3",
+    "popular_repo": "CodexPlusPlus",
+    "url": "https://github.com/BigPizzaV3",
+    "repo_url": "https://github.com/BigPizzaV3/CodexPlusPlus"
+  },
+  {
+    "username": "dgtlmoon",
+    "display_name": "dgtlmoon",
+    "popular_repo": "changedetection.io",
+    "url": "https://github.com/dgtlmoon",
+    "repo_url": "https://github.com/dgtlmoon/changedetection.io"
+  },
+  {
+    "username": "vshulcz",
+    "display_name": "Vlad Shulcz",
+    "popular_repo": "deja-vu",
+    "url": "https://github.com/vshulcz",
+    "repo_url": "https://github.com/vshulcz/deja-vu"
+  },
+  {
+    "username": "liguobao",
+    "display_name": "李国宝",
+    "popular_repo": "ds-harness-remote",
+    "url": "https://github.com/liguobao",
+    "repo_url": "https://github.com/liguobao/ds-harness-remote"
+  },
+  {
+    "username": "nicoburns",
+    "display_name": "Nico Burns",
+    "popular_repo": "blessed-rs",
+    "url": "https://github.com/nicoburns",
+    "repo_url": "https://github.com/nicoburns/blessed-rs"
+  },
+  {
+    "username": "tenderlove",
+    "display_name": "Aaron Patterson",
+    "popular_repo": "zruby",
+    "url": "https://github.com/tenderlove",
+    "repo_url": "https://github.com/tenderlove/zruby"
+  },
+  {
+    "username": "kevaundray",
+    "display_name": "kevaundray",
+    "popular_repo": "",
+    "url": "https://github.com/kevaundray",
+    "repo_url": ""
+  },
+  {
+    "username": "rdimitrov",
+    "display_name": "Radoslav Dimitrov",
+    "popular_repo": "",
+    "url": "https://github.com/rdimitrov",
+    "repo_url": ""
+  }
+]
