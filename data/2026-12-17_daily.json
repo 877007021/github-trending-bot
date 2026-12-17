@@ -1,0 +1,122 @@
+[
+  {
+    "name": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "total_stars": 10238,
+    "delta_stars": 620,
+    "delta_text": "620 stars today",
+    "forks": 1259,
+    "url": "https://github.com/openai/plugins"
+  },
+  {
+    "name": "danieldaeschle/rusty-teams",
+    "description": "A fast, native Microsoft Teams chat client.",
+    "language": "Rust",
+    "total_stars": 2662,
+    "delta_stars": 825,
+    "delta_text": "825 stars today",
+    "forks": 286,
+    "url": "https://github.com/danieldaeschle/rusty-teams"
+  },
+  {
+    "name": "heygen-com/hyperframes",
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "language": "TypeScript",
+    "total_stars": 108744,
+    "delta_stars": 2118,
+    "delta_text": "2,118 stars today",
+    "forks": 10144,
+    "url": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "total_stars": 71451,
+    "delta_stars": 753,
+    "delta_text": "753 stars today",
+    "forks": 7030,
+    "url": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  {
+    "name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "total_stars": 349756,
+    "delta_stars": 1313,
+    "delta_text": "1,313 stars today",
+    "forks": 29662,
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "total_stars": 18088,
+    "delta_stars": 2614,
+    "delta_text": "2,614 stars today",
+    "forks": 3106,
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "name": "Zaneris/passenger",
+    "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "language": "C#",
+    "total_stars": 1924,
+    "delta_stars": 523,
+    "delta_text": "523 stars today",
+    "forks": 141,
+    "url": "https://github.com/Zaneris/passenger"
+  },
+  {
+    "name": "horizon-rust/horizon",
+    "description": "Minecraft 26.3 rewritten in Rust.",
+    "language": "Rust",
+    "total_stars": 14882,
+    "delta_stars": 1040,
+    "delta_text": "1,040 stars today",
+    "forks": 2516,
+    "url": "https://github.com/horizon-rust/horizon"
+  },
+  {
+    "name": "jamwithai/production-agentic-rag-course",
+    "description": "",
+    "language": "Python",
+    "total_stars": 10956,
+    "delta_stars": 173,
+    "delta_text": "173 stars today",
+    "forks": 2357,
+    "url": "https://github.com/jamwithai/production-agentic-rag-course"
+  },
+  {
+    "name": "vllm-project/vllm-ascend",
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "language": "Python",
+    "total_stars": 3386,
+    "delta_stars": 6,
+    "delta_text": "6 stars today",
+    "forks": 3053,
+    "url": "https://github.com/vllm-project/vllm-ascend"
+  },
+  {
+    "name": "aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "language": "Go",
+    "total_stars": 40531,
+    "delta_stars": 48,
+    "delta_text": "48 stars today",
+    "forks": 1068,
+    "url": "https://github.com/aquasecurity/trivy"
+  },
+  {
+    "name": "gofiber/fiber",
+    "description": "⚡️ Express inspired web framework written in Go",
+    "language": "Go",
+    "total_stars": 40730,
+    "delta_stars": 33,
+    "delta_text": "33 stars today",
+    "forks": 2237,
+    "url": "https://github.com/gofiber/fiber"
+  }
+]
