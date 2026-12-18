@@ -1,0 +1,112 @@
+[
+  {
+    "name": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "total_stars": 11300,
+    "delta_stars": 1248,
+    "delta_text": "1,248 stars today",
+    "forks": 1343,
+    "url": "https://github.com/openai/plugins"
+  },
+  {
+    "name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "total_stars": 350906,
+    "delta_stars": 1347,
+    "delta_text": "1,347 stars today",
+    "forks": 29750,
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "total_stars": 72573,
+    "delta_stars": 1265,
+    "delta_text": "1,265 stars today",
+    "forks": 7104,
+    "url": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  {
+    "name": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "total_stars": 6002,
+    "delta_stars": 265,
+    "delta_text": "265 stars today",
+    "forks": 644,
+    "url": "https://github.com/google-gemini/gemini-skills"
+  },
+  {
+    "name": "danieldaeschle/rusty-teams",
+    "description": "A fast, native Microsoft Teams chat client.",
+    "language": "Rust",
+    "total_stars": 3077,
+    "delta_stars": 670,
+    "delta_text": "670 stars today",
+    "forks": 327,
+    "url": "https://github.com/danieldaeschle/rusty-teams"
+  },
+  {
+    "name": "gofiber/fiber",
+    "description": "⚡️ Express inspired web framework written in Go",
+    "language": "Go",
+    "total_stars": 40987,
+    "delta_stars": 385,
+    "delta_text": "385 stars today",
+    "forks": 2251,
+    "url": "https://github.com/gofiber/fiber"
+  },
+  {
+    "name": "commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "language": "Python",
+    "total_stars": 65358,
+    "delta_stars": 218,
+    "delta_text": "218 stars today",
+    "forks": 11581,
+    "url": "https://github.com/commaai/openpilot"
+  },
+  {
+    "name": "aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "language": "Go",
+    "total_stars": 40824,
+    "delta_stars": 369,
+    "delta_text": "369 stars today",
+    "forks": 1082,
+    "url": "https://github.com/aquasecurity/trivy"
+  },
+  {
+    "name": "Zaneris/passenger",
+    "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+    "language": "C#",
+    "total_stars": 2164,
+    "delta_stars": 386,
+    "delta_text": "386 stars today",
+    "forks": 151,
+    "url": "https://github.com/Zaneris/passenger"
+  },
+  {
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "total_stars": 19227,
+    "delta_stars": 1419,
+    "delta_text": "1,419 stars today",
+    "forks": 3254,
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "name": "obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.",
+    "language": "Shell",
+    "total_stars": 339820,
+    "delta_stars": 571,
+    "delta_text": "571 stars today",
+    "forks": 30258,
+    "url": "https://github.com/obra/superpowers"
+  }
+]

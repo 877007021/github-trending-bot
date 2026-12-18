@@ -1,0 +1,172 @@
+[
+  {
+    "name": "BaaRai/ARTEX",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "language": "Go",
+    "total_stars": 45176,
+    "delta_stars": 39703,
+    "delta_text": "39,703 stars this month",
+    "forks": 16239,
+    "url": "https://github.com/BaaRai/ARTEX"
+  },
+  {
+    "name": "elementalsouls/Claude-BugHunter",
+    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "language": "Python",
+    "total_stars": 39236,
+    "delta_stars": 31430,
+    "delta_text": "31,430 stars this month",
+    "forks": 3627,
+    "url": "https://github.com/elementalsouls/Claude-BugHunter"
+  },
+  {
+    "name": "mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+    "language": "Python",
+    "total_stars": 85392,
+    "delta_stars": 17109,
+    "delta_text": "17,109 stars this month",
+    "forks": 7723,
+    "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "name": "HKUDS/CLI-Anything",
+    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "language": "Python",
+    "total_stars": 74418,
+    "delta_stars": 15649,
+    "delta_text": "15,649 stars this month",
+    "forks": 6830,
+    "url": "https://github.com/HKUDS/CLI-Anything"
+  },
+  {
+    "name": "google-labs-code/stitch-skills",
+    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "language": "TypeScript",
+    "total_stars": 18349,
+    "delta_stars": 8556,
+    "delta_text": "8,556 stars this month",
+    "forks": 1803,
+    "url": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+    "name": "pingdotgg/t3code",
+    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "language": "TypeScript",
+    "total_stars": 104036,
+    "delta_stars": 40810,
+    "delta_text": "40,810 stars this month",
+    "forks": 17447,
+    "url": "https://github.com/pingdotgg/t3code"
+  },
+  {
+    "name": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "total_stars": 25977,
+    "delta_stars": 9261,
+    "delta_text": "9,261 stars this month",
+    "forks": 2958,
+    "url": "https://github.com/cursor/plugins"
+  },
+  {
+    "name": "p-e-w/heretic",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "language": "Python",
+    "total_stars": 47583,
+    "delta_stars": 6440,
+    "delta_text": "6,440 stars this month",
+    "forks": 10096,
+    "url": "https://github.com/p-e-w/heretic"
+  },
+  {
+    "name": "stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "language": "TypeScript",
+    "total_stars": 192059,
+    "delta_stars": 64558,
+    "delta_text": "64,558 stars this month",
+    "forks": 12403,
+    "url": "https://github.com/stablyai/orca"
+  },
+  {
+    "name": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "total_stars": 11301,
+    "delta_stars": 2840,
+    "delta_text": "2,840 stars this month",
+    "forks": 1343,
+    "url": "https://github.com/openai/plugins"
+  },
+  {
+    "name": "anthropics/skills",
+    "description": "Public repository for Agent Skills",
+    "language": "Python",
+    "total_stars": 209101,
+    "delta_stars": 13113,
+    "delta_text": "13,113 stars this month",
+    "forks": 24477,
+    "url": "https://github.com/anthropics/skills"
+  },
+  {
+    "name": "jingyaogong/minimind",
+    "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+    "language": "Python",
+    "total_stars": 77344,
+    "delta_stars": 11949,
+    "delta_text": "11,949 stars this month",
+    "forks": 10062,
+    "url": "https://github.com/jingyaogong/minimind"
+  },
+  {
+    "name": "obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.",
+    "language": "Shell",
+    "total_stars": 339820,
+    "delta_stars": 23443,
+    "delta_text": "23,443 stars this month",
+    "forks": 30258,
+    "url": "https://github.com/obra/superpowers"
+  },
+  {
+    "name": "VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "language": "",
+    "total_stars": 142050,
+    "delta_stars": 14427,
+    "delta_text": "14,427 stars this month",
+    "forks": 15347,
+    "url": "https://github.com/VoltAgent/awesome-design-md"
+  },
+  {
+    "name": "mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "language": "JavaScript",
+    "total_stars": 42153,
+    "delta_stars": 8015,
+    "delta_text": "8,015 stars this month",
+    "forks": 2778,
+    "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "name": "LadybirdBrowser/ladybird",
+    "description": "Truly independent web browser",
+    "language": "Rust",
+    "total_stars": 72096,
+    "delta_stars": 5219,
+    "delta_text": "5,219 stars this month",
+    "forks": 3488,
+    "url": "https://github.com/LadybirdBrowser/ladybird"
+  },
+  {
+    "name": "kajisho5/ffmpeg-skill",
+    "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "language": "Python",
+    "total_stars": 17481,
+    "delta_stars": 9967,
+    "delta_text": "9,967 stars this month",
+    "forks": 1330,
+    "url": "https://github.com/kajisho5/ffmpeg-skill"
+  }
+]
