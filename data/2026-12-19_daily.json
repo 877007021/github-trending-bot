@@ -1,0 +1,132 @@
+[
+  {
+    "name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "total_stars": 352088,
+    "delta_stars": 1243,
+    "delta_text": "1,243 stars today",
+    "forks": 29851,
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "name": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "total_stars": 4079,
+    "delta_stars": 677,
+    "delta_text": "677 stars today",
+    "forks": 277,
+    "url": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "name": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "total_stars": 12020,
+    "delta_stars": 1136,
+    "delta_text": "1,136 stars today",
+    "forks": 1404,
+    "url": "https://github.com/openai/plugins"
+  },
+  {
+    "name": "php/php-src",
+    "description": "The PHP Interpreter",
+    "language": "C",
+    "total_stars": 41990,
+    "delta_stars": 24,
+    "delta_text": "24 stars today",
+    "forks": 8563,
+    "url": "https://github.com/php/php-src"
+  },
+  {
+    "name": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "total_stars": 6598,
+    "delta_stars": 718,
+    "delta_text": "718 stars today",
+    "forks": 679,
+    "url": "https://github.com/google-gemini/gemini-skills"
+  },
+  {
+    "name": "commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "language": "Python",
+    "total_stars": 65851,
+    "delta_stars": 719,
+    "delta_text": "719 stars today",
+    "forks": 11617,
+    "url": "https://github.com/commaai/openpilot"
+  },
+  {
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "total_stars": 73615,
+    "delta_stars": 1184,
+    "delta_text": "1,184 stars today",
+    "forks": 7146,
+    "url": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  {
+    "name": "obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.",
+    "language": "Shell",
+    "total_stars": 340468,
+    "delta_stars": 712,
+    "delta_text": "712 stars today",
+    "forks": 30300,
+    "url": "https://github.com/obra/superpowers"
+  },
+  {
+    "name": "unitycatalog/unitycatalog",
+    "description": "Open, Multi-modal Catalog for Data &amp; AI",
+    "language": "Java",
+    "total_stars": 4038,
+    "delta_stars": 68,
+    "delta_text": "68 stars today",
+    "forks": 758,
+    "url": "https://github.com/unitycatalog/unitycatalog"
+  },
+  {
+    "name": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "total_stars": 10589,
+    "delta_stars": 24,
+    "delta_text": "24 stars today",
+    "forks": 886,
+    "url": "https://github.com/fastrepl/anarlog"
+  },
+  {
+    "name": "aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "language": "Go",
+    "total_stars": 41117,
+    "delta_stars": 323,
+    "delta_text": "323 stars today",
+    "forks": 1090,
+    "url": "https://github.com/aquasecurity/trivy"
+  },
+  {
+    "name": "vllm-project/vllm-ascend",
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "language": "Python",
+    "total_stars": 3517,
+    "delta_stars": 22,
+    "delta_text": "22 stars today",
+    "forks": 3080,
+    "url": "https://github.com/vllm-project/vllm-ascend"
+  },
+  {
+    "name": "NVIDIA/physicsnemo",
+    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "language": "Python",
+    "total_stars": 3836,
+    "delta_stars": 38,
+    "delta_text": "38 stars today",
+    "forks": 892,
+    "url": "https://github.com/NVIDIA/physicsnemo"
+  }
+]
