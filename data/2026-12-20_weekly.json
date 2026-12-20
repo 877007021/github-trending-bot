@@ -1,0 +1,162 @@
+[
+  {
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "total_stars": 20594,
+    "delta_stars": 9188,
+    "delta_text": "9,188 stars this week",
+    "forks": 3449,
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "name": "twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "language": "TypeScript",
+    "total_stars": 20437,
+    "delta_stars": 11441,
+    "delta_text": "11,441 stars this week",
+    "forks": 2072,
+    "url": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  {
+    "name": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "total_stars": 12280,
+    "delta_stars": 3634,
+    "delta_text": "3,634 stars this week",
+    "forks": 1442,
+    "url": "https://github.com/openai/plugins"
+  },
+  {
+    "name": "mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "language": "JavaScript",
+    "total_stars": 42917,
+    "delta_stars": 5515,
+    "delta_text": "5,515 stars this week",
+    "forks": 2827,
+    "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "total_stars": 74102,
+    "delta_stars": 4166,
+    "delta_text": "4,166 stars this week",
+    "forks": 7177,
+    "url": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  {
+    "name": "Ray-lea/Argus",
+    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "language": "Rust",
+    "total_stars": 27690,
+    "delta_stars": 11610,
+    "delta_text": "11,610 stars this week",
+    "forks": 927,
+    "url": "https://github.com/Ray-lea/Argus"
+  },
+  {
+    "name": "langbot-app/LangBot",
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "language": "Python",
+    "total_stars": 26094,
+    "delta_stars": 2531,
+    "delta_text": "2,531 stars this week",
+    "forks": 2435,
+    "url": "https://github.com/langbot-app/LangBot"
+  },
+  {
+    "name": "magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "language": "Rust",
+    "total_stars": 22966,
+    "delta_stars": 4755,
+    "delta_text": "4,755 stars this week",
+    "forks": 1912,
+    "url": "https://github.com/magnitudedev/magnitude"
+  },
+  {
+    "name": "NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "language": "Python",
+    "total_stars": 274608,
+    "delta_stars": 3944,
+    "delta_text": "3,944 stars this week",
+    "forks": 62736,
+    "url": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "name": "shiyu-coder/Kronos",
+    "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "language": "Python",
+    "total_stars": 50312,
+    "delta_stars": 1443,
+    "delta_text": "1,443 stars this week",
+    "forks": 8259,
+    "url": "https://github.com/shiyu-coder/Kronos"
+  },
+  {
+    "name": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "total_stars": 7115,
+    "delta_stars": 1508,
+    "delta_text": "1,508 stars this week",
+    "forks": 718,
+    "url": "https://github.com/google-gemini/gemini-skills"
+  },
+  {
+    "name": "zed-industries/gpui",
+    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "language": "Rust",
+    "total_stars": 8007,
+    "delta_stars": 2226,
+    "delta_text": "2,226 stars this week",
+    "forks": 387,
+    "url": "https://github.com/zed-industries/gpui"
+  },
+  {
+    "name": "stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "language": "TypeScript",
+    "total_stars": 196786,
+    "delta_stars": 19157,
+    "delta_text": "19,157 stars this week",
+    "forks": 12742,
+    "url": "https://github.com/stablyai/orca"
+  },
+  {
+    "name": "DietrichGebert/ponytail",
+    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "language": "JavaScript",
+    "total_stars": 216666,
+    "delta_stars": 6668,
+    "delta_text": "6,668 stars this week",
+    "forks": 12749,
+    "url": "https://github.com/DietrichGebert/ponytail"
+  },
+  {
+    "name": "jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "language": "C++",
+    "total_stars": 8651,
+    "delta_stars": 2194,
+    "delta_text": "2,194 stars this week",
+    "forks": 1423,
+    "url": "https://github.com/jesdga95/basalt"
+  },
+  {
+    "name": "koala73/worldmonitor",
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "language": "TypeScript",
+    "total_stars": 95751,
+    "delta_stars": 2563,
+    "delta_text": "2,563 stars this week",
+    "forks": 14651,
+    "url": "https://github.com/koala73/worldmonitor"
+  }
+]

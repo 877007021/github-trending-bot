@@ -1,0 +1,177 @@
+[
+  {
+    "username": "ccheever",
+    "display_name": "Charlie Cheever",
+    "popular_repo": "llp",
+    "url": "https://github.com/ccheever",
+    "repo_url": "https://github.com/ccheever/llp"
+  },
+  {
+    "username": "eduwxyz",
+    "display_name": "Eduardo Machado",
+    "popular_repo": "tucano",
+    "url": "https://github.com/eduwxyz",
+    "repo_url": "https://github.com/eduwxyz/tucano"
+  },
+  {
+    "username": "sam-goodwin",
+    "display_name": "sam",
+    "popular_repo": "eventual",
+    "url": "https://github.com/sam-goodwin",
+    "repo_url": "https://github.com/sam-goodwin/eventual"
+  },
+  {
+    "username": "deepcoldy",
+    "display_name": "DeepCold",
+    "popular_repo": "botmux",
+    "url": "https://github.com/deepcoldy",
+    "repo_url": "https://github.com/deepcoldy/botmux"
+  },
+  {
+    "username": "hoangsvit",
+    "display_name": "David Nguyen",
+    "popular_repo": "google-ai",
+    "url": "https://github.com/hoangsvit",
+    "repo_url": "https://github.com/hoangsvit/google-ai"
+  },
+  {
+    "username": "ranxianglei",
+    "display_name": "ranxianglei",
+    "popular_repo": "billion-context",
+    "url": "https://github.com/ranxianglei",
+    "repo_url": "https://github.com/ranxianglei/billion-context"
+  },
+  {
+    "username": "eugenioenko",
+    "display_name": "Eugene Yakhnenko",
+    "popular_repo": "ttt",
+    "url": "https://github.com/eugenioenko",
+    "repo_url": "https://github.com/eugenioenko/ttt"
+  },
+  {
+    "username": "t8y2",
+    "display_name": "t8y2",
+    "popular_repo": "dbx",
+    "url": "https://github.com/t8y2",
+    "repo_url": "https://github.com/t8y2/dbx"
+  },
+  {
+    "username": "zhukunpenglinyutong",
+    "display_name": "朱昆鹏",
+    "popular_repo": "jetbrains-cc-gui",
+    "url": "https://github.com/zhukunpenglinyutong",
+    "repo_url": "https://github.com/zhukunpenglinyutong/jetbrains-cc-gui"
+  },
+  {
+    "username": "mxsm",
+    "display_name": "mxsm",
+    "popular_repo": "rocketmq-rust",
+    "url": "https://github.com/mxsm",
+    "repo_url": "https://github.com/mxsm/rocketmq-rust"
+  },
+  {
+    "username": "abue-ammar",
+    "display_name": "Abue Ammar",
+    "popular_repo": "tinycast",
+    "url": "https://github.com/abue-ammar",
+    "repo_url": "https://github.com/abue-ammar/tinycast"
+  },
+  {
+    "username": "DeusData",
+    "display_name": "Martin Vogel",
+    "popular_repo": "codebase-memory-mcp",
+    "url": "https://github.com/DeusData",
+    "repo_url": "https://github.com/DeusData/codebase-memory-mcp"
+  },
+  {
+    "username": "robertnisipeanu",
+    "display_name": "Robert Nisipeanu",
+    "popular_repo": "mgu-store",
+    "url": "https://github.com/robertnisipeanu",
+    "repo_url": "https://github.com/robertnisipeanu/mgu-store"
+  },
+  {
+    "username": "emilk",
+    "display_name": "Emil Ernerfeldt",
+    "popular_repo": "egui",
+    "url": "https://github.com/emilk",
+    "repo_url": "https://github.com/emilk/egui"
+  },
+  {
+    "username": "lollipopkit",
+    "display_name": "lollipopkit🏳️‍⚧️",
+    "popular_repo": "ServerBox",
+    "url": "https://github.com/lollipopkit",
+    "repo_url": "https://github.com/lollipopkit/ServerBox"
+  },
+  {
+    "username": "SXP-Simon",
+    "display_name": "Helian Nuits",
+    "popular_repo": "Panache",
+    "url": "https://github.com/SXP-Simon",
+    "repo_url": "https://github.com/SXP-Simon/Panache"
+  },
+  {
+    "username": "Aaqibhafeezkhan",
+    "display_name": "Aaqibhafeez Khan",
+    "popular_repo": "DeHTML",
+    "url": "https://github.com/Aaqibhafeezkhan",
+    "repo_url": "https://github.com/Aaqibhafeezkhan/DeHTML"
+  },
+  {
+    "username": "Tarquinen",
+    "display_name": "Dan Smolsky",
+    "popular_repo": "opencode-dynamic-context-pruning",
+    "url": "https://github.com/Tarquinen",
+    "repo_url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning"
+  },
+  {
+    "username": "mvanhorn",
+    "display_name": "Matt Van Horn",
+    "popular_repo": "last30days-skill",
+    "url": "https://github.com/mvanhorn",
+    "repo_url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "username": "justrach",
+    "display_name": "Rach",
+    "popular_repo": "firelang",
+    "url": "https://github.com/justrach",
+    "repo_url": "https://github.com/justrach/firelang"
+  },
+  {
+    "username": "ritankarsaha",
+    "display_name": "RITANKAR SAHA",
+    "popular_repo": "AgentReplay",
+    "url": "https://github.com/ritankarsaha",
+    "repo_url": "https://github.com/ritankarsaha/AgentReplay"
+  },
+  {
+    "username": "jamiepine",
+    "display_name": "Jamie Pine",
+    "popular_repo": "voicebox",
+    "url": "https://github.com/jamiepine",
+    "repo_url": "https://github.com/jamiepine/voicebox"
+  },
+  {
+    "username": "maccman",
+    "display_name": "Alex MacClaw",
+    "popular_repo": "awesome-health-stack",
+    "url": "https://github.com/maccman",
+    "repo_url": "https://github.com/maccman/awesome-health-stack"
+  },
+  {
+    "username": "justin808",
+    "display_name": "Justin Gordon",
+    "popular_repo": "",
+    "url": "https://github.com/justin808",
+    "repo_url": ""
+  },
+  {
+    "username": "chernistry",
+    "display_name": "Alex Chernysh",
+    "popular_repo": "coactivity",
+    "url": "https://github.com/chernistry",
+    "repo_url": "https://github.com/chernistry/coactivity"
+  }
+]
