@@ -1,0 +1,132 @@
+[
+  {
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "total_stars": 21997,
+    "delta_stars": 8514,
+    "delta_text": "8,514 stars this week",
+    "forks": 3705,
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "name": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "total_stars": 9173,
+    "delta_stars": 6203,
+    "delta_text": "6,203 stars this week",
+    "forks": 589,
+    "url": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "name": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "total_stars": 12645,
+    "delta_stars": 3891,
+    "delta_text": "3,891 stars this week",
+    "forks": 1482,
+    "url": "https://github.com/openai/plugins"
+  },
+  {
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "total_stars": 74884,
+    "delta_stars": 4857,
+    "delta_text": "4,857 stars this week",
+    "forks": 7247,
+    "url": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  {
+    "name": "twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "language": "TypeScript",
+    "total_stars": 23780,
+    "delta_stars": 9060,
+    "delta_text": "9,060 stars this week",
+    "forks": 2333,
+    "url": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  {
+    "name": "Ray-lea/Argus",
+    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "language": "Rust",
+    "total_stars": 31369,
+    "delta_stars": 11237,
+    "delta_text": "11,237 stars this week",
+    "forks": 1043,
+    "url": "https://github.com/Ray-lea/Argus"
+  },
+  {
+    "name": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "total_stars": 7635,
+    "delta_stars": 2247,
+    "delta_text": "2,247 stars this week",
+    "forks": 755,
+    "url": "https://github.com/google-gemini/gemini-skills"
+  },
+  {
+    "name": "deepseek-ai/3FS",
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "language": "C++",
+    "total_stars": 11702,
+    "delta_stars": 830,
+    "delta_text": "830 stars this week",
+    "forks": 1269,
+    "url": "https://github.com/deepseek-ai/3FS"
+  },
+  {
+    "name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "total_stars": 354773,
+    "delta_stars": 7815,
+    "delta_text": "7,815 stars this week",
+    "forks": 30038,
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "name": "magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "language": "Rust",
+    "total_stars": 23939,
+    "delta_stars": 4335,
+    "delta_text": "4,335 stars this week",
+    "forks": 2003,
+    "url": "https://github.com/magnitudedev/magnitude"
+  },
+  {
+    "name": "NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "language": "Python",
+    "total_stars": 275254,
+    "delta_stars": 3412,
+    "delta_text": "3,412 stars this week",
+    "forks": 62963,
+    "url": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+    "name": "horizon-rust/horizon",
+    "description": "Minecraft 26.3 rewritten in Rust.",
+    "language": "Rust",
+    "total_stars": 15612,
+    "delta_stars": 3261,
+    "delta_text": "3,261 stars this week",
+    "forks": 2623,
+    "url": "https://github.com/horizon-rust/horizon"
+  },
+  {
+    "name": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "total_stars": 12664,
+    "delta_stars": 2079,
+    "delta_text": "2,079 stars this week",
+    "forks": 977,
+    "url": "https://github.com/fastrepl/anarlog"
+  }
+]
