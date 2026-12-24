@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "total_stars": 11714,
+    "delta_stars": 9219,
+    "delta_text": "9,219 stars this week",
+    "forks": 727,
+    "url": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "name": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "total_stars": 12952,
+    "delta_stars": 3459,
+    "delta_text": "3,459 stars this week",
+    "forks": 1508,
+    "url": "https://github.com/openai/plugins"
+  },
+  {
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "total_stars": 75474,
+    "delta_stars": 4733,
+    "delta_text": "4,733 stars this week",
+    "forks": 7303,
+    "url": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  {
+    "name": "deepseek-ai/3FS",
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "language": "C++",
+    "total_stars": 12570,
+    "delta_stars": 1847,
+    "delta_text": "1,847 stars this week",
+    "forks": 1321,
+    "url": "https://github.com/deepseek-ai/3FS"
+  },
+  {
+    "name": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "total_stars": 13832,
+    "delta_stars": 3416,
+    "delta_text": "3,416 stars this week",
+    "forks": 1034,
+    "url": "https://github.com/fastrepl/anarlog"
+  },
+  {
+    "name": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "total_stars": 7902,
+    "delta_stars": 2498,
+    "delta_text": "2,498 stars this week",
+    "forks": 779,
+    "url": "https://github.com/google-gemini/gemini-skills"
+  },
+  {
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "total_stars": 23225,
+    "delta_stars": 5794,
+    "delta_text": "5,794 stars this week",
+    "forks": 3950,
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "name": "Ray-lea/Argus",
+    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "language": "Rust",
+    "total_stars": 34838,
+    "delta_stars": 11651,
+    "delta_text": "11,651 stars this week",
+    "forks": 1136,
+    "url": "https://github.com/Ray-lea/Argus"
+  },
+  {
+    "name": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "language": "Python",
+    "total_stars": 8745,
+    "delta_stars": 2748,
+    "delta_text": "2,748 stars this week",
+    "forks": 868,
+    "url": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+    "name": "commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "language": "Python",
+    "total_stars": 66671,
+    "delta_stars": 1937,
+    "delta_text": "1,937 stars this week",
+    "forks": 11702,
+    "url": "https://github.com/commaai/openpilot"
+  },
+  {
+    "name": "HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "language": "Python",
+    "total_stars": 43174,
+    "delta_stars": 2785,
+    "delta_text": "2,785 stars this week",
+    "forks": 6799,
+    "url": "https://github.com/HKUDS/Vibe-Trading"
+  },
+  {
+    "name": "sickn33/agentic-awesome-skills",
+    "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "language": "Python",
+    "total_stars": 54721,
+    "delta_stars": 2983,
+    "delta_text": "2,983 stars this week",
+    "forks": 7821,
+    "url": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+    "name": "0x4m4/hexstrike-ai",
+    "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "language": "Python",
+    "total_stars": 16574,
+    "delta_stars": 2008,
+    "delta_text": "2,008 stars this week",
+    "forks": 3376,
+    "url": "https://github.com/0x4m4/hexstrike-ai"
+  },
+  {
+    "name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "total_stars": 356306,
+    "delta_stars": 7195,
+    "delta_text": "7,195 stars this week",
+    "forks": 30176,
+    "url": "https://github.com/mattpocock/skills"
+  }
+]
