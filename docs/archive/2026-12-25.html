@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub 热点速报 - 2026-12-25</title>
+    <meta name="description" content="GitHub Trending 每日热门榜单 - 2026 年 12 月 25 日">
+    <style>
+        :root {
+            --bg: #0d1117;
+            --card: #161b22;
+            --border: #30363d;
+            --text: #e6edf3;
+            --text-secondary: #8b949e;
+            --accent: #58a6ff;
+            --accent2: #f78166;
+            --green: #3fb950;
+            --red: #f85149;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', Helvetica, Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            font-size: 2.5em;
+            background: linear-gradient(135deg, var(--accent), var(--accent2));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 8px;
+        }
+        .header .subtitle { color: var(--text-secondary); font-size: 1.1em; }
+        .header .date { color: var(--text-secondary); margin-top: 12px; font-size: 0.95em; }
+        .header .nav-links { margin-top: 16px; }
+        .header .nav-links a {
+            color: var(--accent);
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 0.9em;
+        }
+        .header .nav-links a:hover { text-decoration: underline; }
+
+        /* Sections */
+        .section {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+        .section h2 {
+            font-size: 1.4em;
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border);
+        }
+        .empty { color: var(--text-secondary); text-align: center; padding: 20px; }
+
+        /* Tables */
+        .table-wrapper { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; font-size: 0.9em; }
+        th {
+            text-align: left;
+            padding: 10px 12px;
+            color: var(--text-secondary);
+            font-weight: 600;
+            font-size: 0.85em;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border-bottom: 2px solid var(--border);
+            white-space: nowrap;
+        }
+        td { padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+        tr.even { background: rgba(255,255,255,0.02); }
+        tr:hover { background: rgba(88,166,255,0.06); }
+        .rank { width: 40px; text-align: center; color: var(--text-secondary); font-weight: 600; }
+        .repo a { color: var(--accent); text-decoration: none; font-weight: 500; }
+        .repo a:hover { text-decoration: underline; }
+        .desc { color: var(--text-secondary); max-width: 350px; }
+        .lang-cell { white-space: nowrap; }
+        .lang-dot {
+            display: inline-block;
+            width: 10px; height: 10px;
+            border-radius: 50%;
+            margin-right: 6px;
+            vertical-align: middle;
+        }
+        .lang { color: var(--text-secondary); font-size: 0.85em; }
+        .stars { text-align: right; white-space: nowrap; }
+        .delta { text-align: right; color: var(--green); font-weight: 600; white-space: nowrap; }
+
+        /* Dev table */
+        .dev { white-space: nowrap; }
+        .dev .avatar {
+            width: 28px; height: 28px;
+            border-radius: 50%;
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+        .dev a { color: var(--accent); text-decoration: none; font-weight: 500; }
+        .dev a:hover { text-decoration: underline; }
+        .dev .username { color: var(--text-secondary); font-size: 0.85em; margin-left: 6px; }
+        .dev-repo a { color: var(--text); text-decoration: none; }
+        .dev-repo a:hover { color: var(--accent); }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: var(--text-secondary);
+            font-size: 0.85em;
+            border-top: 1px solid var(--border);
+            margin-top: 30px;
+        }
+        .footer a { color: var(--accent); text-decoration: none; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header h1 { font-size: 1.8em; }
+            .section { padding: 16px; }
+            table { font-size: 0.8em; }
+            .desc { max-width: 200px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔥 GitHub 热点速报</h1>
+            <div class="subtitle">Trending Repositories & Developers</div>
+            <div class="date">2026 年 12 月 25 日</div>
+            <div class="nav-links">
+                <a href="../index.html">📋 首页</a>
+                <a href="https://github.com/trending" target="_blank" rel="noopener">🔗 GitHub Trending</a>
+            </div>
+        </div>
+
+        
+    <div class="section">
+        <h2>📊 今日热门榜 (Daily Trending)</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>项目</th>
+                        <th>描述</th>
+                        <th>语言</th>
+                        <th>⭐ 总数</th>
+                        <th>📈 增长</th>
+                    </tr>
+                </thead>
+                <tbody>
+        <tr class="even">
+            <td class="rank">1</td>
+            <td class="repo">
+                <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener">nextlevelbuilder/ui-ux-pro-max-skill</a>
+            </td>
+            <td class="desc">An AI skill that provides design intelligence for building professional UI/UX ac...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 17.0w</td>
+            <td class="delta">+1.3k</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">2</td>
+            <td class="repo">
+                <a href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener">google-gemini/demolab</a>
+            </td>
+            <td class="desc">Skills, prompts, and scripts used to build and reproduce Gemini model demos</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#f1e05a"></span><span class="lang">JavaScript</span></td>
+            <td class="stars">⭐ 9.5k</td>
+            <td class="delta">+560</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">3</td>
+            <td class="repo">
+                <a href="https://github.com/google/skills" target="_blank" rel="noopener">google/skills</a>
+            </td>
+            <td class="desc">Agent Skills for Google products and technologies</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 2.7w</td>
+            <td class="delta">+267</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">4</td>
+            <td class="repo">
+                <a href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener">NVIDIA/NOCA</a>
+            </td>
+            <td class="desc">NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, bro...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 1.2w</td>
+            <td class="delta">+1.7k</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">5</td>
+            <td class="repo">
+                <a href="https://github.com/earendil-works/pi" target="_blank" rel="noopener">earendil-works/pi</a>
+            </td>
+            <td class="desc">AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3178c6"></span><span class="lang">TypeScript</span></td>
+            <td class="stars">⭐ 12.9w</td>
+            <td class="delta">+422</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">6</td>
+            <td class="repo">
+                <a href="https://github.com/stablyai/orca" target="_blank" rel="noopener">stablyai/orca</a>
+            </td>
+            <td class="desc">Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, ...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3178c6"></span><span class="lang">TypeScript</span></td>
+            <td class="stars">⭐ 21.1w</td>
+            <td class="delta">+3.0k</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">7</td>
+            <td class="repo">
+                <a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener">kalil0321/reverse-api-engineer</a>
+            </td>
+            <td class="desc">Reverse engineer any website into a typed API client. Works with Claude Code, Co...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 1.0w</td>
+            <td class="delta">+986</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">8</td>
+            <td class="repo">
+                <a href="https://github.com/f/prompts.chat" target="_blank" rel="noopener">f/prompts.chat</a>
+            </td>
+            <td class="desc">f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#8b8b8b"></span><span class="lang">MDX</span></td>
+            <td class="stars">⭐ 18.1w</td>
+            <td class="delta">+127</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">9</td>
+            <td class="repo">
+                <a href="https://github.com/hacksider/Deep-Live-Cam" target="_blank" rel="noopener">hacksider/Deep-Live-Cam</a>
+            </td>
+            <td class="desc">real time face swap and one-click video deepfake with only a single image</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 10.2w</td>
+            <td class="delta">+450</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">10</td>
+            <td class="repo">
+                <a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener">alibaba/open-code-review</a>
+            </td>
+            <td class="desc">Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture c...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#00ADD8"></span><span class="lang">Go</span></td>
+            <td class="stars">⭐ 6.1w</td>
+            <td class="delta">+444</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">11</td>
+            <td class="repo">
+                <a href="https://github.com/BerriAI/litellm" target="_blank" rel="noopener">BerriAI/litellm</a>
+            </td>
+            <td class="desc">The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 6.6w</td>
+            <td class="delta">+75</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">12</td>
+            <td class="repo">
+                <a href="https://github.com/fastrepl/anarlog" target="_blank" rel="noopener">fastrepl/anarlog</a>
+            </td>
+            <td class="desc">Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#dea584"></span><span class="lang">Rust</span></td>
+            <td class="stars">⭐ 1.4w</td>
+            <td class="delta">+373</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">13</td>
+            <td class="repo">
+                <a href="https://github.com/anthropics/skills" target="_blank" rel="noopener">anthropics/skills</a>
+            </td>
+            <td class="desc">Public repository for Agent Skills</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 21.2w</td>
+            <td class="delta">+414</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">14</td>
+            <td class="repo">
+                <a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener">pingdotgg/t3code</a>
+            </td>
+            <td class="desc">The best way to control Claude Code, Codex and more from any computer or phone</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3178c6"></span><span class="lang">TypeScript</span></td>
+            <td class="stars">⭐ 11.1w</td>
+            <td class="delta">+1.1k</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">15</td>
+            <td class="repo">
+                <a href="https://github.com/anthropics/sandbox-runtime" target="_blank" rel="noopener">anthropics/sandbox-runtime</a>
+            </td>
+            <td class="desc">A lightweight sandboxing tool for enforcing filesystem and network restrictions ...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3178c6"></span><span class="lang">TypeScript</span></td>
+            <td class="stars">⭐ 8.4k</td>
+            <td class="delta">+435</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">16</td>
+            <td class="repo">
+                <a href="https://github.com/pydantic/monty" target="_blank" rel="noopener">pydantic/monty</a>
+            </td>
+            <td class="desc">A secure Python sandbox, written in Rust, for code written by AI.</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#dea584"></span><span class="lang">Rust</span></td>
+            <td class="stars">⭐ 9.9k</td>
+            <td class="delta">+118</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">17</td>
+            <td class="repo">
+                <a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener">Thysrael/Horizon</a>
+            </td>
+            <td class="desc">📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chi...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 1.7w</td>
+            <td class="delta">+361</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">18</td>
+            <td class="repo">
+                <a href="https://github.com/x119/OpenIHU" target="_blank" rel="noopener">x119/OpenIHU</a>
+            </td>
+            <td class="desc">Take control of your Volvo.</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 248</td>
+            <td class="delta">+37</td>
+        </tr></tbody>
+            </table>
+        </div>
+    </div>
+        
+    <div class="section">
+        <h2>🚀 本周升星榜 (Weekly Rising Stars)</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>项目</th>
+                        <th>描述</th>
+                        <th>语言</th>
+                        <th>⭐ 总数</th>
+                        <th>📈 增长</th>
+                    </tr>
+                </thead>
+                <tbody>
+        <tr class="even">
+            <td class="rank">1</td>
+            <td class="repo">
+                <a href="https://github.com/Leonxlnx/cinetic" target="_blank" rel="noopener">Leonxlnx/cinetic</a>
+            </td>
+            <td class="desc">Cinematic launch films and motion design from code, directed by your coding agen...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3178c6"></span><span class="lang">TypeScript</span></td>
+            <td class="stars">⭐ 1.2w</td>
+            <td class="delta">+9.5k</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">2</td>
+            <td class="repo">
+                <a href="https://github.com/deepseek-ai/3FS" target="_blank" rel="noopener">deepseek-ai/3FS</a>
+            </td>
+            <td class="desc">A high-performance distributed file system designed to address the challenges of...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#f34b7d"></span><span class="lang">C++</span></td>
+            <td class="stars">⭐ 1.3w</td>
+            <td class="delta">+2.1k</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">3</td>
+            <td class="repo">
+                <a href="https://github.com/fastrepl/anarlog" target="_blank" rel="noopener">fastrepl/anarlog</a>
+            </td>
+            <td class="desc">Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#dea584"></span><span class="lang">Rust</span></td>
+            <td class="stars">⭐ 1.4w</td>
+            <td class="delta">+3.8k</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">4</td>
+            <td class="repo">
+                <a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener">shanraisshan/claude-code-best-practice</a>
+            </td>
+            <td class="desc">from vibe coding to agentic engineering - practice makes claude perfect</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#e34c26"></span><span class="lang">HTML</span></td>
+            <td class="stars">⭐ 7.6w</td>
+            <td class="delta">+3.8k</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">5</td>
+            <td class="repo">
+                <a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener">kalil0321/reverse-api-engineer</a>
+            </td>
+            <td class="desc">Reverse engineer any website into a typed API client. Works with Claude Code, Co...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 1.0w</td>
+            <td class="delta">+3.4k</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">6</td>
+            <td class="repo">
+                <a href="https://github.com/google-gemini/gemini-skills" target="_blank" rel="noopener">google-gemini/gemini-skills</a>
+            </td>
+            <td class="desc">Skills for the Gemini API, SDK and model/agent interactions</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 8.1k</td>
+            <td class="delta">+2.4k</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">7</td>
+            <td class="repo">
+                <a href="https://github.com/openai/plugins" target="_blank" rel="noopener">openai/plugins</a>
+            </td>
+            <td class="desc">OpenAI Plugins</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#f1e05a"></span><span class="lang">JavaScript</span></td>
+            <td class="stars">⭐ 1.3w</td>
+            <td class="delta">+2.4k</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">8</td>
+            <td class="repo">
+                <a href="https://github.com/Ray-lea/Argus" target="_blank" rel="noopener">Ray-lea/Argus</a>
+            </td>
+            <td class="desc">现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI K...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#dea584"></span><span class="lang">Rust</span></td>
+            <td class="stars">⭐ 3.6w</td>
+            <td class="delta">+1.2w</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">9</td>
+            <td class="repo">
+                <a href="https://github.com/HKUDS/Vibe-Trading" target="_blank" rel="noopener">HKUDS/Vibe-Trading</a>
+            </td>
+            <td class="desc">"Vibe-Trading: Your Personal Trading Agent"</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 4.3w</td>
+            <td class="delta">+3.2k</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">10</td>
+            <td class="repo">
+                <a href="https://github.com/sickn33/agentic-awesome-skills" target="_blank" rel="noopener">sickn33/agentic-awesome-skills</a>
+            </td>
+            <td class="desc">3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. A...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 5.5w</td>
+            <td class="delta">+3.2k</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">11</td>
+            <td class="repo">
+                <a href="https://github.com/0x4m4/hexstrike-ai" target="_blank" rel="noopener">0x4m4/hexstrike-ai</a>
+            </td>
+            <td class="desc">HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, G...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 1.7w</td>
+            <td class="delta">+2.1k</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">12</td>
+            <td class="repo">
+                <a href="https://github.com/anomalyco/rune" target="_blank" rel="noopener">anomalyco/rune</a>
+            </td>
+            <td class="desc">Rune: Native UI framework</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#dea584"></span><span class="lang">Rust</span></td>
+            <td class="stars">⭐ 1.4w</td>
+            <td class="delta">+3.4k</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">13</td>
+            <td class="repo">
+                <a href="https://github.com/commaai/openpilot" target="_blank" rel="noopener">commaai/openpilot</a>
+            </td>
+            <td class="desc">openpilot is an operating system for robotics. Currently, it upgrades the driver...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 6.7w</td>
+            <td class="delta">+1.8k</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">14</td>
+            <td class="repo">
+                <a href="https://github.com/immich-app/immich" target="_blank" rel="noopener">immich-app/immich</a>
+            </td>
+            <td class="desc">High performance self-hosted photo and video management solution.</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3178c6"></span><span class="lang">TypeScript</span></td>
+            <td class="stars">⭐ 12.4w</td>
+            <td class="delta">+2.2k</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">15</td>
+            <td class="repo">
+                <a href="https://github.com/NVIDIA/garak" target="_blank" rel="noopener">NVIDIA/garak</a>
+            </td>
+            <td class="desc">the LLM vulnerability scanner</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 1.3w</td>
+            <td class="delta">+2.5k</td>
+        </tr></tbody>
+            </table>
+        </div>
+    </div>
+        
+    <div class="section">
+        <h2>👑 本月升星榜 (Monthly Rising Stars)</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>项目</th>
+                        <th>描述</th>
+                        <th>语言</th>
+                        <th>⭐ 总数</th>
+                        <th>📈 增长</th>
+                    </tr>
+                </thead>
+                <tbody>
+        <tr class="even">
+            <td class="rank">1</td>
+            <td class="repo">
+                <a href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener">BaaRai/ARTEX</a>
+            </td>
+            <td class="desc">ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#00ADD8"></span><span class="lang">Go</span></td>
+            <td class="stars">⭐ 5.2w</td>
+            <td class="delta">+3.3w</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">2</td>
+            <td class="repo">
+                <a href="https://github.com/p-e-w/heretic" target="_blank" rel="noopener">p-e-w/heretic</a>
+            </td>
+            <td class="desc">Training-free language model modification: Remove censorship, suppress slop, red...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 5.0w</td>
+            <td class="delta">+7.1k</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">3</td>
+            <td class="repo">
+                <a href="https://github.com/openai/plugins" target="_blank" rel="noopener">openai/plugins</a>
+            </td>
+            <td class="desc">OpenAI Plugins</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#f1e05a"></span><span class="lang">JavaScript</span></td>
+            <td class="stars">⭐ 1.3w</td>
+            <td class="delta">+4.8k</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">4</td>
+            <td class="repo">
+                <a href="https://github.com/stablyai/orca" target="_blank" rel="noopener">stablyai/orca</a>
+            </td>
+            <td class="desc">Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, ...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3178c6"></span><span class="lang">TypeScript</span></td>
+            <td class="stars">⭐ 21.1w</td>
+            <td class="delta">+7.6w</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">5</td>
+            <td class="repo">
+                <a href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener">langbot-app/LangBot</a>
+            </td>
+            <td class="desc">AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugi...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 2.7w</td>
+            <td class="delta">+7.8k</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">6</td>
+            <td class="repo">
+                <a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">mvanhorn/last30days-skill</a>
+            </td>
+            <td class="desc">The #1 agentic social search engine. AI agent skill that researches any topic ac...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 8.7w</td>
+            <td class="delta">+1.4w</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">7</td>
+            <td class="repo">
+                <a href="https://github.com/VoltAgent/awesome-design-md" target="_blank" rel="noopener">VoltAgent/awesome-design-md</a>
+            </td>
+            <td class="desc">A collection of DESIGN.md files analysis by popular brand design systems. Drop o...</td>
+            <td class="lang-cell"><span class="lang">-</span></td>
+            <td class="stars">⭐ 14.6w</td>
+            <td class="delta">+1.7w</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">8</td>
+            <td class="repo">
+                <a href="https://github.com/google-gemini/gemini-skills" target="_blank" rel="noopener">google-gemini/gemini-skills</a>
+            </td>
+            <td class="desc">Skills for the Gemini API, SDK and model/agent interactions</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 8.1k</td>
+            <td class="delta">+3.4k</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">9</td>
+            <td class="repo">
+                <a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener">elementalsouls/Claude-BugHunter</a>
+            </td>
+            <td class="desc">A Claude Code skill bundle for bug hunting and external red-team work - 88 skill...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 4.1w</td>
+            <td class="delta">+2.0w</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">10</td>
+            <td class="repo">
+                <a href="https://github.com/MengTo/Skills" target="_blank" rel="noopener">MengTo/Skills</a>
+            </td>
+            <td class="desc">Agent skills for designers and builders using Codex, Claude, Cursor, and other A...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#e34c26"></span><span class="lang">HTML</span></td>
+            <td class="stars">⭐ 1.4w</td>
+            <td class="delta">+5.7k</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">11</td>
+            <td class="repo">
+                <a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener">mksglu/context-mode</a>
+            </td>
+            <td class="desc">Free, local plugin that keeps tool output out of your coding agent's context win...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#f1e05a"></span><span class="lang">JavaScript</span></td>
+            <td class="stars">⭐ 4.4w</td>
+            <td class="delta">+1.0w</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">12</td>
+            <td class="repo">
+                <a href="https://github.com/cursor/plugins" target="_blank" rel="noopener">cursor/plugins</a>
+            </td>
+            <td class="desc">Cursor plugin specification and official plugins</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3178c6"></span><span class="lang">TypeScript</span></td>
+            <td class="stars">⭐ 2.8w</td>
+            <td class="delta">+8.7k</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">13</td>
+            <td class="repo">
+                <a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener">thesysdev/openui</a>
+            </td>
+            <td class="desc">The Open Standard for Generative UI</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3178c6"></span><span class="lang">TypeScript</span></td>
+            <td class="stars">⭐ 2.5w</td>
+            <td class="delta">+9.8k</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">14</td>
+            <td class="repo">
+                <a href="https://github.com/wondelai/skills" target="_blank" rel="noopener">wondelai/skills</a>
+            </td>
+            <td class="desc">Solve business, design and code problems with the methods of well-known books. 6...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#89e051"></span><span class="lang">Shell</span></td>
+            <td class="stars">⭐ 3.9k</td>
+            <td class="delta">+1.0k</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">15</td>
+            <td class="repo">
+                <a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener">pingdotgg/t3code</a>
+            </td>
+            <td class="desc">The best way to control Claude Code, Codex and more from any computer or phone</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3178c6"></span><span class="lang">TypeScript</span></td>
+            <td class="stars">⭐ 11.1w</td>
+            <td class="delta">+3.5w</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">16</td>
+            <td class="repo">
+                <a href="https://github.com/google-labs-code/stitch-skills" target="_blank" rel="noopener">google-labs-code/stitch-skills</a>
+            </td>
+            <td class="desc">A library of Agent Skills designed to work with the Stitch MCP server. Each skil...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3178c6"></span><span class="lang">TypeScript</span></td>
+            <td class="stars">⭐ 1.9w</td>
+            <td class="delta">+6.5k</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">17</td>
+            <td class="repo">
+                <a href="https://github.com/anthropics/skills" target="_blank" rel="noopener">anthropics/skills</a>
+            </td>
+            <td class="desc">Public repository for Agent Skills</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#3572A5"></span><span class="lang">Python</span></td>
+            <td class="stars">⭐ 21.2w</td>
+            <td class="delta">+1.2w</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">18</td>
+            <td class="repo">
+                <a href="https://github.com/lemomo-ai/lemo-opuscar" target="_blank" rel="noopener">lemomo-ai/lemo-opuscar</a>
+            </td>
+            <td class="desc">A toolbox of film styles made in code for Claude Code: 99 ready to use, and your...</td>
+            <td class="lang-cell"><span class="lang-dot" style="background:#f1e05a"></span><span class="lang">JavaScript</span></td>
+            <td class="stars">⭐ 3.3w</td>
+            <td class="delta">+1.2w</td>
+        </tr></tbody>
+            </table>
+        </div>
+    </div>
+        
+    <div class="section">
+        <h2>👨‍💻 热门开发者 (Trending Developers)</h2>
+        <div class="table-wrapper">
+            <table class="dev-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>开发者</th>
+                        <th>热门仓库</th>
+                    </tr>
+                </thead>
+                <tbody>
+        <tr class="even">
+            <td class="rank">1</td>
+            <td class="dev">
+                <img src="https://github.com/davdxpx.png?size=32" alt="davdxpx" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/davdxpx" target="_blank" rel="noopener">𝕏0L0™</a>
+                <span class="username">@davdxpx</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/davdxpx/peanuts-native" target="_blank" rel="noopener">peanuts-native</a></td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">2</td>
+            <td class="dev">
+                <img src="https://github.com/DouweM.png?size=32" alt="DouweM" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/DouweM" target="_blank" rel="noopener">Douwe Maan</a>
+                <span class="username">@DouweM</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/DouweM/ai-harness-course" target="_blank" rel="noopener">ai-harness-course</a></td>
+        </tr>
+        <tr class="even">
+            <td class="rank">3</td>
+            <td class="dev">
+                <img src="https://github.com/amir20.png?size=32" alt="amir20" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/amir20" target="_blank" rel="noopener">Amir Raminfar</a>
+                <span class="username">@amir20</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/amir20/dozzle" target="_blank" rel="noopener">dozzle</a></td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">4</td>
+            <td class="dev">
+                <img src="https://github.com/dipankar.png?size=32" alt="dipankar" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/dipankar" target="_blank" rel="noopener">Dipankar Sarkar</a>
+                <span class="username">@dipankar</span>
+            </td>
+            <td class="dev-repo">-</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">5</td>
+            <td class="dev">
+                <img src="https://github.com/avenoxai.png?size=32" alt="avenoxai" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/avenoxai" target="_blank" rel="noopener">Avenox</a>
+                <span class="username">@avenoxai</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/avenoxai/avenoxbeyin" target="_blank" rel="noopener">avenoxbeyin</a></td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">6</td>
+            <td class="dev">
+                <img src="https://github.com/pacocartones.png?size=32" alt="pacocartones" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/pacocartones" target="_blank" rel="noopener">Paco Cartones</a>
+                <span class="username">@pacocartones</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/pacocartones/free-llm-api-hub" target="_blank" rel="noopener">free-llm-api-hub</a></td>
+        </tr>
+        <tr class="even">
+            <td class="rank">7</td>
+            <td class="dev">
+                <img src="https://github.com/DenisSergeevitch.png?size=32" alt="DenisSergeevitch" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/DenisSergeevitch" target="_blank" rel="noopener">Denis Shiryaev</a>
+                <span class="username">@DenisSergeevitch</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/DenisSergeevitch/ex-ussr-kinship-research" target="_blank" rel="noopener">ex-ussr-kinship-research</a></td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">8</td>
+            <td class="dev">
+                <img src="https://github.com/shihabal3amri.png?size=32" alt="shihabal3amri" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/shihabal3amri" target="_blank" rel="noopener">Shihab</a>
+                <span class="username">@shihabal3amri</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/shihabal3amri/DiPlay" target="_blank" rel="noopener">DiPlay</a></td>
+        </tr>
+        <tr class="even">
+            <td class="rank">9</td>
+            <td class="dev">
+                <img src="https://github.com/kalil0321.png?size=32" alt="kalil0321" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/kalil0321" target="_blank" rel="noopener">kalil0321</a>
+                <span class="username">@kalil0321</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener">reverse-api-engineer</a></td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">10</td>
+            <td class="dev">
+                <img src="https://github.com/zzet.png?size=32" alt="zzet" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/zzet" target="_blank" rel="noopener">Andrew Kumanyaev</a>
+                <span class="username">@zzet</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/zzet/gortex" target="_blank" rel="noopener">gortex</a></td>
+        </tr>
+        <tr class="even">
+            <td class="rank">11</td>
+            <td class="dev">
+                <img src="https://github.com/jhaizhou-ops.png?size=32" alt="jhaizhou-ops" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/jhaizhou-ops" target="_blank" rel="noopener">jhaizhou-ops</a>
+                <span class="username">@jhaizhou-ops</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/jhaizhou-ops/S2Arm" target="_blank" rel="noopener">S2Arm</a></td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">12</td>
+            <td class="dev">
+                <img src="https://github.com/timneutkens.png?size=32" alt="timneutkens" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/timneutkens" target="_blank" rel="noopener">Tim Neutkens</a>
+                <span class="username">@timneutkens</span>
+            </td>
+            <td class="dev-repo">-</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">13</td>
+            <td class="dev">
+                <img src="https://github.com/cliffhall.png?size=32" alt="cliffhall" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/cliffhall" target="_blank" rel="noopener">Cliff Hall</a>
+                <span class="username">@cliffhall</span>
+            </td>
+            <td class="dev-repo">-</td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">14</td>
+            <td class="dev">
+                <img src="https://github.com/mvanhorn.png?size=32" alt="mvanhorn" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/mvanhorn" target="_blank" rel="noopener">Matt Van Horn</a>
+                <span class="username">@mvanhorn</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">last30days-skill</a></td>
+        </tr>
+        <tr class="even">
+            <td class="rank">15</td>
+            <td class="dev">
+                <img src="https://github.com/bcherny.png?size=32" alt="bcherny" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/bcherny" target="_blank" rel="noopener">Boris Cherny</a>
+                <span class="username">@bcherny</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/bcherny/universe-of-programs-over-time" target="_blank" rel="noopener">universe-of-programs-over-time</a></td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">16</td>
+            <td class="dev">
+                <img src="https://github.com/ppenna.png?size=32" alt="ppenna" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/ppenna" target="_blank" rel="noopener">Pedro Henrique Penna</a>
+                <span class="username">@ppenna</span>
+            </td>
+            <td class="dev-repo">-</td>
+        </tr>
+        <tr class="even">
+            <td class="rank">17</td>
+            <td class="dev">
+                <img src="https://github.com/max-sixty.png?size=32" alt="max-sixty" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/max-sixty" target="_blank" rel="noopener">Maximilian Roos</a>
+                <span class="username">@max-sixty</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/max-sixty/worktrunk" target="_blank" rel="noopener">worktrunk</a></td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">18</td>
+            <td class="dev">
+                <img src="https://github.com/gtsteffaniak.png?size=32" alt="gtsteffaniak" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/gtsteffaniak" target="_blank" rel="noopener">Graham Steffaniak</a>
+                <span class="username">@gtsteffaniak</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/gtsteffaniak/filebrowser" target="_blank" rel="noopener">filebrowser</a></td>
+        </tr>
+        <tr class="even">
+            <td class="rank">19</td>
+            <td class="dev">
+                <img src="https://github.com/garrytan.png?size=32" alt="garrytan" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/garrytan" target="_blank" rel="noopener">Garry Tan</a>
+                <span class="username">@garrytan</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/garrytan/gstack" target="_blank" rel="noopener">gstack</a></td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">20</td>
+            <td class="dev">
+                <img src="https://github.com/orkunisitmak.png?size=32" alt="orkunisitmak" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/orkunisitmak" target="_blank" rel="noopener">orkunisitmak</a>
+                <span class="username">@orkunisitmak</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/orkunisitmak/nashi-app" target="_blank" rel="noopener">nashi-app</a></td>
+        </tr>
+        <tr class="even">
+            <td class="rank">21</td>
+            <td class="dev">
+                <img src="https://github.com/maziyarpanahi.png?size=32" alt="maziyarpanahi" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/maziyarpanahi" target="_blank" rel="noopener">Maziyar Panahi</a>
+                <span class="username">@maziyarpanahi</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/maziyarpanahi/openmed" target="_blank" rel="noopener">openmed</a></td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">22</td>
+            <td class="dev">
+                <img src="https://github.com/benbrandt.png?size=32" alt="benbrandt" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/benbrandt" target="_blank" rel="noopener">Ben Brandt</a>
+                <span class="username">@benbrandt</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/benbrandt/text-splitter" target="_blank" rel="noopener">text-splitter</a></td>
+        </tr>
+        <tr class="even">
+            <td class="rank">23</td>
+            <td class="dev">
+                <img src="https://github.com/sokrypton.png?size=32" alt="sokrypton" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/sokrypton" target="_blank" rel="noopener">Sergey Ovchinnikov</a>
+                <span class="username">@sokrypton</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/sokrypton/colabfold-agents" target="_blank" rel="noopener">colabfold-agents</a></td>
+        </tr>
+        <tr class="odd">
+            <td class="rank">24</td>
+            <td class="dev">
+                <img src="https://github.com/ayangweb.png?size=32" alt="ayangweb" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/ayangweb" target="_blank" rel="noopener">ayangweb</a>
+                <span class="username">@ayangweb</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/ayangweb/BongoCat" target="_blank" rel="noopener">BongoCat</a></td>
+        </tr>
+        <tr class="even">
+            <td class="rank">25</td>
+            <td class="dev">
+                <img src="https://github.com/marketcalls.png?size=32" alt="marketcalls" class="avatar" loading="lazy" onerror="this.style.display='none'">
+                <a href="https://github.com/marketcalls" target="_blank" rel="noopener">Marketcalls</a>
+                <span class="username">@marketcalls</span>
+            </td>
+            <td class="dev-repo"><a href="https://github.com/marketcalls/openalgo" target="_blank" rel="noopener">openalgo</a></td>
+        </tr></tbody>
+            </table>
+        </div>
+    </div>
+
+        <div class="footer">
+            <p>数据来源：<a href="https://github.com/trending" target="_blank" rel="noopener">GitHub Trending</a> | 自动生成于 2026-12-25 10:58</p>
+            <p style="margin-top: 8px;">由 GitHub Actions 每日自动更新 ⚡</p>
+        </div>
+    </div>
+</body>
+</html>
