@@ -1,0 +1,152 @@
+[
+  {
+    "name": "google/GNM",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "language": "Python",
+    "total_stars": 10643,
+    "delta_stars": 6797,
+    "delta_text": "6,797 stars this week",
+    "forks": 982,
+    "url": "https://github.com/google/GNM"
+  },
+  {
+    "name": "openhackai/OpenHack",
+    "description": "The #1 Open Source Pentest Harness",
+    "language": "TypeScript",
+    "total_stars": 6261,
+    "delta_stars": 3707,
+    "delta_text": "3,707 stars this week",
+    "forks": 943,
+    "url": "https://github.com/openhackai/OpenHack"
+  },
+  {
+    "name": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "total_stars": 14480,
+    "delta_stars": 8024,
+    "delta_text": "8,024 stars this week",
+    "forks": 916,
+    "url": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "name": "Thysrael/Horizon",
+    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
+    "language": "Python",
+    "total_stars": 21260,
+    "delta_stars": 4365,
+    "delta_text": "4,365 stars this week",
+    "forks": 2850,
+    "url": "https://github.com/Thysrael/Horizon"
+  },
+  {
+    "name": "deepseek-ai/3FS",
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "language": "C++",
+    "total_stars": 12975,
+    "delta_stars": 2004,
+    "delta_text": "2,004 stars this week",
+    "forks": 1358,
+    "url": "https://github.com/deepseek-ai/3FS"
+  },
+  {
+    "name": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "language": "Python",
+    "total_stars": 14000,
+    "delta_stars": 7331,
+    "delta_text": "7,331 stars this week",
+    "forks": 1296,
+    "url": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+    "name": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "total_stars": 14956,
+    "delta_stars": 3474,
+    "delta_text": "3,474 stars this week",
+    "forks": 1092,
+    "url": "https://github.com/fastrepl/anarlog"
+  },
+  {
+    "name": "sickn33/agentic-awesome-skills",
+    "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "language": "Python",
+    "total_stars": 55483,
+    "delta_stars": 2930,
+    "delta_text": "2,930 stars this week",
+    "forks": 7947,
+    "url": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+    "name": "HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "language": "Python",
+    "total_stars": 44330,
+    "delta_stars": 3217,
+    "delta_text": "3,217 stars this week",
+    "forks": 6948,
+    "url": "https://github.com/HKUDS/Vibe-Trading"
+  },
+  {
+    "name": "mlflow/mlflow",
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "language": "Python",
+    "total_stars": 30651,
+    "delta_stars": 1320,
+    "delta_text": "1,320 stars this week",
+    "forks": 6870,
+    "url": "https://github.com/mlflow/mlflow"
+  },
+  {
+    "name": "hacksider/Deep-Live-Cam",
+    "description": "real time face swap and one-click video deepfake with only a single image",
+    "language": "Python",
+    "total_stars": 102679,
+    "delta_stars": 2940,
+    "delta_text": "2,940 stars this week",
+    "forks": 14913,
+    "url": "https://github.com/hacksider/Deep-Live-Cam"
+  },
+  {
+    "name": "NVIDIA/garak",
+    "description": "the LLM vulnerability scanner",
+    "language": "Python",
+    "total_stars": 13512,
+    "delta_stars": 2921,
+    "delta_text": "2,921 stars this week",
+    "forks": 1972,
+    "url": "https://github.com/NVIDIA/garak"
+  },
+  {
+    "name": "immich-app/immich",
+    "description": "High performance self-hosted photo and video management solution.",
+    "language": "TypeScript",
+    "total_stars": 124500,
+    "delta_stars": 1863,
+    "delta_text": "1,863 stars this week",
+    "forks": 8120,
+    "url": "https://github.com/immich-app/immich"
+  },
+  {
+    "name": "Ray-lea/Argus",
+    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "language": "Rust",
+    "total_stars": 40126,
+    "delta_stars": 11111,
+    "delta_text": "11,111 stars this week",
+    "forks": 1297,
+    "url": "https://github.com/Ray-lea/Argus"
+  },
+  {
+    "name": "Jakubantalik/transitions.dev",
+    "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+    "language": "HTML",
+    "total_stars": 8392,
+    "delta_stars": 1326,
+    "delta_text": "1,326 stars this week",
+    "forks": 395,
+    "url": "https://github.com/Jakubantalik/transitions.dev"
+  }
+]

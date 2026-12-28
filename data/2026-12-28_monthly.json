@@ -1,0 +1,212 @@
+[
+  {
+    "name": "BaaRai/ARTEX",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "language": "Go",
+    "total_stars": 55176,
+    "delta_stars": 31941,
+    "delta_text": "31,941 stars this month",
+    "forks": 19747,
+    "url": "https://github.com/BaaRai/ARTEX"
+  },
+  {
+    "name": "jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "language": "C++",
+    "total_stars": 10509,
+    "delta_stars": 8194,
+    "delta_text": "8,194 stars this month",
+    "forks": 1818,
+    "url": "https://github.com/jesdga95/basalt"
+  },
+  {
+    "name": "langbot-app/LangBot",
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "language": "Python",
+    "total_stars": 27486,
+    "delta_stars": 8307,
+    "delta_text": "8,307 stars this month",
+    "forks": 2592,
+    "url": "https://github.com/langbot-app/LangBot"
+  },
+  {
+    "name": "p-e-w/heretic",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "language": "Python",
+    "total_stars": 50116,
+    "delta_stars": 6906,
+    "delta_text": "6,906 stars this month",
+    "forks": 11457,
+    "url": "https://github.com/p-e-w/heretic"
+  },
+  {
+    "name": "stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "language": "TypeScript",
+    "total_stars": 217492,
+    "delta_stars": 75708,
+    "delta_text": "75,708 stars this month",
+    "forks": 14191,
+    "url": "https://github.com/stablyai/orca"
+  },
+  {
+    "name": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "total_stars": 13359,
+    "delta_stars": 5056,
+    "delta_text": "5,056 stars this month",
+    "forks": 1548,
+    "url": "https://github.com/openai/plugins"
+  },
+  {
+    "name": "VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "language": "",
+    "total_stars": 147334,
+    "delta_stars": 18300,
+    "delta_text": "18,300 stars this month",
+    "forks": 15682,
+    "url": "https://github.com/VoltAgent/awesome-design-md"
+  },
+  {
+    "name": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "total_stars": 8428,
+    "delta_stars": 3641,
+    "delta_text": "3,641 stars this month",
+    "forks": 828,
+    "url": "https://github.com/google-gemini/gemini-skills"
+  },
+  {
+    "name": "mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "language": "JavaScript",
+    "total_stars": 44880,
+    "delta_stars": 10519,
+    "delta_text": "10,519 stars this month",
+    "forks": 2957,
+    "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "name": "MengTo/Skills",
+    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "language": "HTML",
+    "total_stars": 14383,
+    "delta_stars": 5889,
+    "delta_text": "5,889 stars this month",
+    "forks": 1478,
+    "url": "https://github.com/MengTo/Skills"
+  },
+  {
+    "name": "ccch1mneyyy/dsh-Go",
+    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "language": "Dart",
+    "total_stars": 81969,
+    "delta_stars": 50250,
+    "delta_text": "50,250 stars this month",
+    "forks": 3411,
+    "url": "https://github.com/ccch1mneyyy/dsh-Go"
+  },
+  {
+    "name": "mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+    "language": "Python",
+    "total_stars": 88159,
+    "delta_stars": 12262,
+    "delta_text": "12,262 stars this month",
+    "forks": 7835,
+    "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "name": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "total_stars": 27423,
+    "delta_stars": 11767,
+    "delta_text": "11,767 stars this month",
+    "forks": 1786,
+    "url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "name": "wondelai/skills",
+    "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+    "language": "Shell",
+    "total_stars": 4318,
+    "delta_stars": 1411,
+    "delta_text": "1,411 stars this month",
+    "forks": 416,
+    "url": "https://github.com/wondelai/skills"
+  },
+  {
+    "name": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "total_stars": 28120,
+    "delta_stars": 8280,
+    "delta_text": "8,280 stars this month",
+    "forks": 3080,
+    "url": "https://github.com/cursor/plugins"
+  },
+  {
+    "name": "unslothai/unsloth",
+    "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "language": "Python",
+    "total_stars": 85478,
+    "delta_stars": 5318,
+    "delta_text": "5,318 stars this month",
+    "forks": 8031,
+    "url": "https://github.com/unslothai/unsloth"
+  },
+  {
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "total_stars": 76450,
+    "delta_stars": 7088,
+    "delta_text": "7,088 stars this month",
+    "forks": 7375,
+    "url": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  {
+    "name": "jundot/omlx",
+    "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "language": "Python",
+    "total_stars": 26428,
+    "delta_stars": 2458,
+    "delta_text": "2,458 stars this month",
+    "forks": 2557,
+    "url": "https://github.com/jundot/omlx"
+  },
+  {
+    "name": "sickn33/agentic-awesome-skills",
+    "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "language": "Python",
+    "total_stars": 55483,
+    "delta_stars": 5057,
+    "delta_text": "5,057 stars this month",
+    "forks": 7947,
+    "url": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+    "name": "Wan-Video/Wan2.2",
+    "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+    "language": "Python",
+    "total_stars": 21092,
+    "delta_stars": 2057,
+    "delta_text": "2,057 stars this month",
+    "forks": 3041,
+    "url": "https://github.com/Wan-Video/Wan2.2"
+  },
+  {
+    "name": "mrdoob/three.js",
+    "description": "JavaScript 3D Library.",
+    "language": "JavaScript",
+    "total_stars": 123075,
+    "delta_stars": 3584,
+    "delta_text": "3,584 stars this month",
+    "forks": 37567,
+    "url": "https://github.com/mrdoob/three.js"
+  }
+]
