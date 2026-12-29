@@ -1,0 +1,172 @@
+[
+  {
+    "name": "Thysrael/Horizon",
+    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "language": "Python",
+    "total_stars": 22887,
+    "delta_stars": 6163,
+    "delta_text": "6,163 stars this week",
+    "forks": 2985,
+    "url": "https://github.com/Thysrael/Horizon"
+  },
+  {
+    "name": "google/GNM",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "language": "Python",
+    "total_stars": 11131,
+    "delta_stars": 5340,
+    "delta_text": "5,340 stars this week",
+    "forks": 1026,
+    "url": "https://github.com/google/GNM"
+  },
+  {
+    "name": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "language": "Python",
+    "total_stars": 14821,
+    "delta_stars": 7825,
+    "delta_text": "7,825 stars this week",
+    "forks": 1395,
+    "url": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+    "name": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "total_stars": 15309,
+    "delta_stars": 6968,
+    "delta_text": "6,968 stars this week",
+    "forks": 967,
+    "url": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "name": "deepseek-ai/3FS",
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "language": "C++",
+    "total_stars": 13060,
+    "delta_stars": 1672,
+    "delta_text": "1,672 stars this week",
+    "forks": 1368,
+    "url": "https://github.com/deepseek-ai/3FS"
+  },
+  {
+    "name": "openhackai/OpenHack",
+    "description": "The #1 Open Source Pentest Harness",
+    "language": "TypeScript",
+    "total_stars": 6511,
+    "delta_stars": 2828,
+    "delta_text": "2,828 stars this week",
+    "forks": 976,
+    "url": "https://github.com/openhackai/OpenHack"
+  },
+  {
+    "name": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "total_stars": 15197,
+    "delta_stars": 2923,
+    "delta_text": "2,923 stars this week",
+    "forks": 1106,
+    "url": "https://github.com/fastrepl/anarlog"
+  },
+  {
+    "name": "HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "language": "Python",
+    "total_stars": 44656,
+    "delta_stars": 3228,
+    "delta_text": "3,228 stars this week",
+    "forks": 6983,
+    "url": "https://github.com/HKUDS/Vibe-Trading"
+  },
+  {
+    "name": "hacksider/Deep-Live-Cam",
+    "description": "real time face swap and one-click video deepfake with only a single image",
+    "language": "Python",
+    "total_stars": 103018,
+    "delta_stars": 2978,
+    "delta_text": "2,978 stars this week",
+    "forks": 14941,
+    "url": "https://github.com/hacksider/Deep-Live-Cam"
+  },
+  {
+    "name": "mlflow/mlflow",
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "language": "Python",
+    "total_stars": 30787,
+    "delta_stars": 1426,
+    "delta_text": "1,426 stars this week",
+    "forks": 6876,
+    "url": "https://github.com/mlflow/mlflow"
+  },
+  {
+    "name": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "total_stars": 11252,
+    "delta_stars": 3153,
+    "delta_text": "3,153 stars this week",
+    "forks": 948,
+    "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+    "name": "Jakubantalik/transitions.dev",
+    "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+    "language": "HTML",
+    "total_stars": 8600,
+    "delta_stars": 1405,
+    "delta_text": "1,405 stars this week",
+    "forks": 400,
+    "url": "https://github.com/Jakubantalik/transitions.dev"
+  },
+  {
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "language": "Python",
+    "total_stars": 174990,
+    "delta_stars": 8272,
+    "delta_text": "8,272 stars this week",
+    "forks": 18120,
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+    "name": "sickn33/agentic-awesome-skills",
+    "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "language": "Python",
+    "total_stars": 55796,
+    "delta_stars": 2473,
+    "delta_text": "2,473 stars this week",
+    "forks": 7982,
+    "url": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+    "name": "NVIDIA/garak",
+    "description": "the LLM vulnerability scanner",
+    "language": "Python",
+    "total_stars": 13662,
+    "delta_stars": 2314,
+    "delta_text": "2,314 stars this week",
+    "forks": 1988,
+    "url": "https://github.com/NVIDIA/garak"
+  },
+  {
+    "name": "Gamer92000/echo-dot-assist",
+    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "language": "C",
+    "total_stars": 4412,
+    "delta_stars": 1556,
+    "delta_text": "1,556 stars this week",
+    "forks": 396,
+    "url": "https://github.com/Gamer92000/echo-dot-assist"
+  },
+  {
+    "name": "Ray-lea/Argus",
+    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "language": "Rust",
+    "total_stars": 42187,
+    "delta_stars": 10904,
+    "delta_text": "10,904 stars this week",
+    "forks": 1358,
+    "url": "https://github.com/Ray-lea/Argus"
+  }
+]
