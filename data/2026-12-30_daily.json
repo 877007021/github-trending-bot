@@ -1,0 +1,112 @@
+[
+  {
+    "name": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "total_stars": 13345,
+    "delta_stars": 2086,
+    "delta_text": "2,086 stars today",
+    "forks": 1090,
+    "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "total_stars": 30608,
+    "delta_stars": 2508,
+    "delta_text": "2,508 stars today",
+    "forks": 5381,
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "name": "Thysrael/Horizon",
+    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "language": "Python",
+    "total_stars": 23949,
+    "delta_stars": 1197,
+    "delta_text": "1,197 stars today",
+    "forks": 3091,
+    "url": "https://github.com/Thysrael/Horizon"
+  },
+  {
+    "name": "thisnick/agent-wechat",
+    "description": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
+    "language": "Rust",
+    "total_stars": 5297,
+    "delta_stars": 1877,
+    "delta_text": "1,877 stars today",
+    "forks": 2175,
+    "url": "https://github.com/thisnick/agent-wechat"
+  },
+  {
+    "name": "shinyobjectz/raea",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "language": "TypeScript",
+    "total_stars": 8019,
+    "delta_stars": 295,
+    "delta_text": "295 stars today",
+    "forks": 606,
+    "url": "https://github.com/shinyobjectz/raea"
+  },
+  {
+    "name": "infiniflow/ragflow",
+    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "language": "Go",
+    "total_stars": 96766,
+    "delta_stars": 280,
+    "delta_text": "280 stars today",
+    "forks": 11863,
+    "url": "https://github.com/infiniflow/ragflow"
+  },
+  {
+    "name": "Panniantong/Agent-Reach",
+    "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "language": "Python",
+    "total_stars": 130461,
+    "delta_stars": 1676,
+    "delta_text": "1,676 stars today",
+    "forks": 11709,
+    "url": "https://github.com/Panniantong/Agent-Reach"
+  },
+  {
+    "name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "total_stars": 361029,
+    "delta_stars": 1134,
+    "delta_text": "1,134 stars today",
+    "forks": 30553,
+    "url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "name": "pbakaus/impeccable",
+    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "language": "Rust",
+    "total_stars": 133148,
+    "delta_stars": 561,
+    "delta_text": "561 stars today",
+    "forks": 8156,
+    "url": "https://github.com/pbakaus/impeccable"
+  },
+  {
+    "name": "HeyPuter/everything",
+    "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+    "language": "JavaScript",
+    "total_stars": 17750,
+    "delta_stars": 692,
+    "delta_text": "692 stars today",
+    "forks": 1702,
+    "url": "https://github.com/HeyPuter/everything"
+  },
+  {
+    "name": "NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "language": "Python",
+    "total_stars": 277596,
+    "delta_stars": 390,
+    "delta_text": "390 stars today",
+    "forks": 63840,
+    "url": "https://github.com/NousResearch/hermes-agent"
+  }
+]

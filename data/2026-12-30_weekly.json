@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Thysrael/Horizon",
+    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "language": "Python",
+    "total_stars": 23951,
+    "delta_stars": 7285,
+    "delta_text": "7,285 stars this week",
+    "forks": 3091,
+    "url": "https://github.com/Thysrael/Horizon"
+  },
+  {
+    "name": "NVIDIA/NOCA",
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "language": "Python",
+    "total_stars": 14562,
+    "delta_stars": 7007,
+    "delta_text": "7,007 stars this week",
+    "forks": 1309,
+    "url": "https://github.com/NVIDIA/NOCA"
+  },
+  {
+    "name": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "language": "Python",
+    "total_stars": 15477,
+    "delta_stars": 8120,
+    "delta_text": "8,120 stars this week",
+    "forks": 1448,
+    "url": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+    "name": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "total_stars": 13345,
+    "delta_stars": 5225,
+    "delta_text": "5,225 stars this week",
+    "forks": 1090,
+    "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+    "name": "hacksider/Deep-Live-Cam",
+    "description": "real time face swap and one-click video deepfake with only a single image",
+    "language": "Python",
+    "total_stars": 103274,
+    "delta_stars": 2906,
+    "delta_text": "2,906 stars this week",
+    "forks": 14969,
+    "url": "https://github.com/hacksider/Deep-Live-Cam"
+  },
+  {
+    "name": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "total_stars": 15850,
+    "delta_stars": 5743,
+    "delta_text": "5,743 stars this week",
+    "forks": 1018,
+    "url": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "name": "google/GNM",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "language": "Python",
+    "total_stars": 11429,
+    "delta_stars": 3589,
+    "delta_text": "3,589 stars this week",
+    "forks": 1055,
+    "url": "https://github.com/google/GNM"
+  },
+  {
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "language": "Python",
+    "total_stars": 175895,
+    "delta_stars": 8920,
+    "delta_text": "8,920 stars this week",
+    "forks": 18197,
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+    "name": "mlflow/mlflow",
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "language": "Python",
+    "total_stars": 30871,
+    "delta_stars": 1505,
+    "delta_text": "1,505 stars this week",
+    "forks": 6871,
+    "url": "https://github.com/mlflow/mlflow"
+  },
+  {
+    "name": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "total_stars": 15367,
+    "delta_stars": 2379,
+    "delta_text": "2,379 stars this week",
+    "forks": 1116,
+    "url": "https://github.com/fastrepl/anarlog"
+  },
+  {
+    "name": "Panniantong/Agent-Reach",
+    "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "language": "Python",
+    "total_stars": 130462,
+    "delta_stars": 6938,
+    "delta_text": "6,938 stars this week",
+    "forks": 11709,
+    "url": "https://github.com/Panniantong/Agent-Reach"
+  },
+  {
+    "name": "Gamer92000/echo-dot-assist",
+    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "language": "C",
+    "total_stars": 4572,
+    "delta_stars": 1641,
+    "delta_text": "1,641 stars this week",
+    "forks": 412,
+    "url": "https://github.com/Gamer92000/echo-dot-assist"
+  },
+  {
+    "name": "sergebulaev/linkedin-skills",
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "language": "Python",
+    "total_stars": 9433,
+    "delta_stars": 2594,
+    "delta_text": "2,594 stars this week",
+    "forks": 1216,
+    "url": "https://github.com/sergebulaev/linkedin-skills"
+  },
+  {
+    "name": "HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "language": "Python",
+    "total_stars": 44880,
+    "delta_stars": 2686,
+    "delta_text": "2,686 stars this week",
+    "forks": 7000,
+    "url": "https://github.com/HKUDS/Vibe-Trading"
+  },
+  {
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "total_stars": 30609,
+    "delta_stars": 7201,
+    "delta_text": "7,201 stars this week",
+    "forks": 5381,
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "name": "anthropics/sandbox-runtime",
+    "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+    "language": "TypeScript",
+    "total_stars": 8760,
+    "delta_stars": 1075,
+    "delta_text": "1,075 stars this week",
+    "forks": 781,
+    "url": "https://github.com/anthropics/sandbox-runtime"
+  },
+  {
+    "name": "google/or-tools",
+    "description": "Google's Operations Research tools:",
+    "language": "C++",
+    "total_stars": 16914,
+    "delta_stars": 2132,
+    "delta_text": "2,132 stars this week",
+    "forks": 2812,
+    "url": "https://github.com/google/or-tools"
+  },
+  {
+    "name": "opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "language": "Python",
+    "total_stars": 89094,
+    "delta_stars": 3455,
+    "delta_text": "3,455 stars this week",
+    "forks": 7199,
+    "url": "https://github.com/opendatalab/MinerU"
+  }
+]
