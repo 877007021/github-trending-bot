@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Thysrael/Horizon",
+    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "language": "Python",
+    "total_stars": 25006,
+    "delta_stars": 8402,
+    "delta_text": "8,402 stars this week",
+    "forks": 3203,
+    "url": "https://github.com/Thysrael/Horizon"
+  },
+  {
+    "name": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "total_stars": 16050,
+    "delta_stars": 8531,
+    "delta_text": "8,531 stars this week",
+    "forks": 1304,
+    "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+    "name": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "language": "Python",
+    "total_stars": 17429,
+    "delta_stars": 7424,
+    "delta_text": "7,424 stars this week",
+    "forks": 1612,
+    "url": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+    "name": "opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "language": "Python",
+    "total_stars": 90663,
+    "delta_stars": 4706,
+    "delta_text": "4,706 stars this week",
+    "forks": 7275,
+    "url": "https://github.com/opendatalab/MinerU"
+  },
+  {
+    "name": "Panniantong/Agent-Reach",
+    "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "language": "Python",
+    "total_stars": 131815,
+    "delta_stars": 8475,
+    "delta_text": "8,475 stars this week",
+    "forks": 11828,
+    "url": "https://github.com/Panniantong/Agent-Reach"
+  },
+  {
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "total_stars": 33266,
+    "delta_stars": 9499,
+    "delta_text": "9,499 stars this week",
+    "forks": 5876,
+    "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "language": "Python",
+    "total_stars": 177418,
+    "delta_stars": 8164,
+    "delta_text": "8,164 stars this week",
+    "forks": 18315,
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+    "name": "anhao/ai-pose-gallery-zh",
+    "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)",
+    "language": "TypeScript",
+    "total_stars": 13760,
+    "delta_stars": 2643,
+    "delta_text": "2,643 stars this week",
+    "forks": 3451,
+    "url": "https://github.com/anhao/ai-pose-gallery-zh"
+  },
+  {
+    "name": "sergebulaev/linkedin-skills",
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "language": "Python",
+    "total_stars": 9807,
+    "delta_stars": 2947,
+    "delta_text": "2,947 stars this week",
+    "forks": 1243,
+    "url": "https://github.com/sergebulaev/linkedin-skills"
+  },
+  {
+    "name": "shinyobjectz/raea",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "language": "TypeScript",
+    "total_stars": 9683,
+    "delta_stars": 2488,
+    "delta_text": "2,488 stars this week",
+    "forks": 692,
+    "url": "https://github.com/shinyobjectz/raea"
+  },
+  {
+    "name": "Gamer92000/echo-dot-assist",
+    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "language": "C",
+    "total_stars": 4845,
+    "delta_stars": 1532,
+    "delta_text": "1,532 stars this week",
+    "forks": 431,
+    "url": "https://github.com/Gamer92000/echo-dot-assist"
+  },
+  {
+    "name": "google/or-tools",
+    "description": "Google's Operations Research tools:",
+    "language": "C++",
+    "total_stars": 17051,
+    "delta_stars": 2299,
+    "delta_text": "2,299 stars this week",
+    "forks": 2821,
+    "url": "https://github.com/google/or-tools"
+  },
+  {
+    "name": "ccch1mneyyy/dsh-Go",
+    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "language": "Dart",
+    "total_stars": 87496,
+    "delta_stars": 13294,
+    "delta_text": "13,294 stars this week",
+    "forks": 3606,
+    "url": "https://github.com/ccch1mneyyy/dsh-Go"
+  },
+  {
+    "name": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "total_stars": 17000,
+    "delta_stars": 4689,
+    "delta_text": "4,689 stars this week",
+    "forks": 1102,
+    "url": "https://github.com/Leonxlnx/cinetic"
+  }
+]
